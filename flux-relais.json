@@ -1,10 +1,25 @@
 {
- "generated_at": "2026-11-30T15:03:26.822613+00:00",
+ "generated_at": "2026-12-01T05:48:28.719631+00:00",
  "window_hours": 72,
  "feeds": {
+  "pixls — search mariengb": {
+   "url": "https://discuss.pixls.us/search.json?q=mariengb%20order%3Alatest",
+   "items": []
+  },
+  "pixls — search \"Marien Photography\"": {
+   "url": "https://discuss.pixls.us/search.json?q=%22Marien%20Photography%22%20order%3Alatest",
+   "items": []
+  },
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "My workflow with 5.7/5.8",
+     "url": "https://discuss.pixls.us/t/my-workflow-with-5-7-5-8/62945",
+     "author": "Masterpiga",
+     "published": "2026-11-30T15:59:29+00:00",
+     "summary": "Sharing this here in case others find it useful and/or informative. The wealth of new features in darktable 5.7 (to be released as 5.8 in a few weeks) has dramatically simplified my workflow. With the exception of required / technical adjustments (distortion, denoising, cropping, etc.), I find myself doing most of my edits touching just four modules: Exposure (multiple instances) Contrast & Texture (multiple instances) AgX (for color) or Spektrafilm (for B&W) Sometimes, but definitely more rarely than I used to, I use one of the following to tweak colors, in order of frequency: Color balance R"
+    },
     {
      "title": "Retouch - All my images have shifted",
      "url": "https://discuss.pixls.us/t/retouch-all-my-images-have-shifted/62927",
@@ -17,7 +32,7 @@
      "url": "https://discuss.pixls.us/t/metadata-adding-a-tag/62917",
      "author": "stuntflyer",
      "published": "2026-11-30T01:48:14+00:00",
-     "summary": "I would like to add in the image information window in the lighttable a “file size” tag pertaining to Megabytes. Is there an easy way to do that? 6 posts - 4 participants Read full topic"
+     "summary": "I would like to add in the image information window in the lighttable a “file size” tag pertaining to Megabytes. Is there an easy way to do that? 13 posts - 6 participants Read full topic"
     },
     {
      "title": "darktable windows inisder program 11/29/26",
@@ -36,11 +51,5 @@
    ]
   }
  },
- "errors": {
-  "pixls — search mariengb": "HTTPError: HTTP Error 404: Not Found",
-  "pixls — search \"Marien Photography\"": "HTTPError: HTTP Error 404: Not Found",
-  "reddit — search mariengb": "HTTPError: HTTP Error 404: Not Found",
-  "reddit — search \"Marien Photography\"": "HTTPError: HTTP Error 429: Too Many Requests",
-  "reddit — r/DarkTable": "HTTPError: HTTP Error 429: Too Many Requests"
- }
+ "errors": {}
 }
