@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:18:03.185746+00:00",
+ "generated_at": "2026-12-04T14:00:21.247965+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -39,7 +39,7 @@
      "url": "https://discuss.pixls.us/t/why-does-hot-pixels-always-sit-below-the-composite-module/63015",
      "author": "wcs",
      "published": "2026-12-02T03:50:21+00:00",
-     "summary": "I’m editing an image that I’m using the composite module on to bring in patches from another image in my roll. When I use the hot pixels module it ONLY denoises the base image, not the image that I have brought in with composite. I tried to move the composite module down below (before) hot pixels but Darktable does not allow it (or the opposite, bringing hot pixels up above, after the composite) Am I correct in understanding this is a bug? Other modules like color calibration also can’t be moved, but they do affect the other image within my composite. How can I get this patched? 2 posts - 2 pa"
+     "summary": "I’m editing an image that I’m using the composite module on to bring in patches from another image in my roll. When I use the hot pixels module it ONLY denoises the base image, not the image that I have brought in with composite. I tried to move the composite module down below (before) hot pixels but Darktable does not allow it (or the opposite, bringing hot pixels up above, after the composite) Am I correct in understanding this is a bug? Other modules like color calibration also can’t be moved, but they do affect the other image within my composite. How can I get this patched? 4 posts - 4 pa"
     }
    ]
   }
