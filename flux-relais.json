@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:22:09.526904+00:00",
+ "generated_at": "2026-12-05T21:54:13.461242+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,11 +14,18 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
+     "title": "Olympus E-M5 Mark III – Incorrect RAW cropping and geometry compared to in-camera JPEG",
+     "url": "https://discuss.pixls.us/t/olympus-e-m5-mark-iii-incorrect-raw-cropping-and-geometry-compared-to-in-camera-jpeg/63223",
+     "author": "GregDigi",
+     "published": "2026-12-05T14:40:17+00:00",
+     "summary": "Hi everyone, I am using Darktable with an Olympus E-M5 Mark III and have a serious problem with RAW image geometry and cropping. Both Lightroom and OM Workspace reproduce the original Olympus JPEG geometry with 100% accuracy when processing the same ORF file. Darktable does not. I have spent more than 50 attempts trying to find a consistent crop adjustment in Darktable, but I cannot achieve an exact match – not even for a single image, let alone find a universal solution. The original files have dimensions of 5240 × 3912 px, while the in-camera JPEG is 5184 × 3888 px. The ORF files also contai"
+    },
+    {
      "title": "Which branch to use when creating a pull request.",
      "url": "https://discuss.pixls.us/t/which-branch-to-use-when-creating-a-pull-request/63216",
      "author": "njtromp",
      "published": "2026-12-05T12:31:44+00:00",
-     "summary": "I was able to solve some problems with tethering with Canon camera’s. One of the problems is that the camera reports “Busy” as soon as you press the physical trigger button. This issue was introduced by a change in libgphoto2 version 2.5.31 for Canon camera’s that disabled the mode-dial. I am willing to create a pull request for a fix so that tethering can be used on Canon camera’s by using the physical trigger button. But I am unsure which branch to use for a pull request. BTW I am using 5.6.2 on OS-X Golden Gate. 2 posts - 1 participant Read full topic"
+     "summary": "I was able to solve some problems with tethering with Canon camera’s. One of the problems is that the camera reports “Busy” as soon as you press the physical trigger button. This issue was introduced by a change in libgphoto2 version 2.5.31 for Canon camera’s that disabled the mode-dial. I am willing to create a pull request for a fix so that tethering can be used on Canon camera’s by using the physical trigger button. But I am unsure which branch to use for a pull request. BTW I am using 5.6.2 on OS-X Golden Gate. 4 posts - 2 participants Read full topic"
     },
     {
      "title": "Color harmony with sRGB",
@@ -33,13 +40,6 @@
      "author": "mino",
      "published": "2026-12-03T15:52:08+00:00",
      "summary": "I’d like to cook up a blog post for darktable.org on how to put the new saturation curve module to use. For that I’d like to gather a few examples and use cases. I found it quite effective at is making foliage glow in shots of landscapes. Raising the right part of the briliance curve makes leaves and blooms glow, similarily to how leaves backlit by a low sitting sun looks to my eyes. If some of you guys found neat use-cases and would like to contribute to the blog post I’d be happy if you could maybe post a photo with and without the saturation curve applied, a personal comment and a screensho"
-    },
-    {
-     "title": "Manual camera selection in denoise module",
-     "url": "https://discuss.pixls.us/t/manual-camera-selection-in-denoise-module/63067",
-     "author": "AdamD",
-     "published": "2026-12-02T20:35:24+00:00",
-     "summary": "Can I somehow manually choose any camera to be used in the denoise module? My OM-5II is not supported yet, while OM-5 is. There is no difference between these sensors so I would be glad to chose OM-5. Maybe OM-5II will be included in dt 5.8? 4 posts - 3 participants Read full topic"
     }
    ]
   }
