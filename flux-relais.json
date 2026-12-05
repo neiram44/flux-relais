@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:39:27.460113+00:00",
+ "generated_at": "2026-12-05T13:22:09.526904+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Which branch to use when creating a pull request.",
+     "url": "https://discuss.pixls.us/t/which-branch-to-use-when-creating-a-pull-request/63216",
+     "author": "njtromp",
+     "published": "2026-12-05T12:31:44+00:00",
+     "summary": "I was able to solve some problems with tethering with Canon camera’s. One of the problems is that the camera reports “Busy” as soon as you press the physical trigger button. This issue was introduced by a change in libgphoto2 version 2.5.31 for Canon camera’s that disabled the mode-dial. I am willing to create a pull request for a fix so that tethering can be used on Canon camera’s by using the physical trigger button. But I am unsure which branch to use for a pull request. BTW I am using 5.6.2 on OS-X Golden Gate. 2 posts - 1 participant Read full topic"
+    },
     {
      "title": "Color harmony with sRGB",
      "url": "https://discuss.pixls.us/t/color-harmony-with-srgb/63127",
@@ -33,13 +40,6 @@
      "author": "AdamD",
      "published": "2026-12-02T20:35:24+00:00",
      "summary": "Can I somehow manually choose any camera to be used in the denoise module? My OM-5II is not supported yet, while OM-5 is. There is no difference between these sensors so I would be glad to chose OM-5. Maybe OM-5II will be included in dt 5.8? 4 posts - 3 participants Read full topic"
-    },
-    {
-     "title": "Why does hot pixels always sit below the composite module?",
-     "url": "https://discuss.pixls.us/t/why-does-hot-pixels-always-sit-below-the-composite-module/63015",
-     "author": "wcs",
-     "published": "2026-12-02T03:50:21+00:00",
-     "summary": "I’m editing an image that I’m using the composite module on to bring in patches from another image in my roll. When I use the hot pixels module it ONLY denoises the base image, not the image that I have brought in with composite. I tried to move the composite module down below (before) hot pixels but Darktable does not allow it (or the opposite, bringing hot pixels up above, after the composite) Am I correct in understanding this is a bug? Other modules like color calibration also can’t be moved, but they do affect the other image within my composite. How can I get this patched? 5 posts - 5 pa"
     }
    ]
   }
