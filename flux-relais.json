@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:07:57.379590+00:00",
+ "generated_at": "2026-12-06T20:32:29.840949+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -26,20 +26,6 @@
      "author": "njtromp",
      "published": "2026-12-05T12:31:44+00:00",
      "summary": "I was able to solve some problems with tethering with Canon camera’s. One of the problems is that the camera reports “Busy” as soon as you press the physical trigger button. This issue was introduced by a change in libgphoto2 version 2.5.31 for Canon camera’s that disabled the mode-dial. I am willing to create a pull request for a fix so that tethering can be used on Canon camera’s by using the physical trigger button. But I am unsure which branch to use for a pull request. BTW I am using 5.6.2 on OS-X Golden Gate. 4 posts - 2 participants Read full topic"
-    },
-    {
-     "title": "Color harmony with sRGB",
-     "url": "https://discuss.pixls.us/t/color-harmony-with-srgb/63127",
-     "author": "darky",
-     "published": "2026-12-03T20:29:14+00:00",
-     "summary": "Continuing the discussion from Color Harmony with RYB : Sorry for restarting this quite old (> 3 years) topic. That is why I created a new topic. I like to add a small contribution using Oklch color space and its possible complementary colors. Not all sRGB colors have a complementary color inside the gamut. I created a RGB color wheel, a CIE 1931 diagram and a Oklch 2D/3D diagram to demonstrate this. You can define the input sRGB color with decimal numers (0 to 255) or with the mouse in the diagrams. Here is a screenshot of the html page I created today: This html page is currently available f"
-    },
-    {
-     "title": "Use Cases for Saturation Curve [dtorg blogpost]",
-     "url": "https://discuss.pixls.us/t/use-cases-for-saturation-curve-dtorg-blogpost/63110",
-     "author": "mino",
-     "published": "2026-12-03T15:52:08+00:00",
-     "summary": "I’d like to cook up a blog post for darktable.org on how to put the new saturation curve module to use. For that I’d like to gather a few examples and use cases. I found it quite effective at is making foliage glow in shots of landscapes. Raising the right part of the briliance curve makes leaves and blooms glow, similarily to how leaves backlit by a low sitting sun looks to my eyes. If some of you guys found neat use-cases and would like to contribute to the blog post I’d be happy if you could maybe post a photo with and without the saturation curve applied, a personal comment and a screensho"
     }
    ]
   }
