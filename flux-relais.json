@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:51:16.087006+00:00",
+ "generated_at": "2026-12-09T14:54:14.435166+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "darktable manual - looking for helping hands",
+     "url": "https://discuss.pixls.us/t/darktable-manual-looking-for-helping-hands/63364",
+     "author": "mino",
+     "published": "2026-12-09T10:37:59+00:00",
+     "summary": "My dear darktable community, I am looking for a set of helping hands to maintain darktables manual . Currently it is mainly me doing the maintenance work but time is tight. For 5.8 there are still quite a number of PRs to be documented. If you are well versed with darktable, have some time on your hands and feel like giving back to the darktable-project I’d be very happy about help with the changes that still need to be documented for 5.8 (see the guide on how to work on the manual) and long term someone who has a bit of time every now and then to document, review PRs and take care of dtdocs u"
+    },
     {
      "title": "Spektrafilm with portable darktable for Windows",
      "url": "https://discuss.pixls.us/t/spektrafilm-with-portable-darktable-for-windows/63292",
