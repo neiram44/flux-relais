@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:43:25.839410+00:00",
+ "generated_at": "2026-12-10T22:45:36.764698+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,18 +14,25 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
+     "title": "Image files deleted, but no skulls showing. Why?",
+     "url": "https://discuss.pixls.us/t/image-files-deleted-but-no-skulls-showing-why/63411",
+     "author": "LateJunction",
+     "published": "2026-12-10T16:20:28+00:00",
+     "summary": "While experimenting with a third-party application for culling images in dark table, I found a situation where images were deleted, on purpose, from my hard drive outside of darktable with darktable still running. I then closed darktable and started it again. It did not show any skulls, in lighttable but, as expected, when I tried to carry out any darkroom operations on the deleted images, (whose thumbnails still show in lighttable), I got a message that the image file was not available. I do not understand why no skulls were shown in lighttable. What have I not understood properly? 7 posts - "
+    },
+    {
+     "title": "Problem with understanding duplicate images in darktable",
+     "url": "https://discuss.pixls.us/t/problem-with-understanding-duplicate-images-in-darktable/63407",
+     "author": "LateJunction",
+     "published": "2026-12-10T13:59:36+00:00",
+     "summary": "It has been my experience, as well as my understanding, that If I use the duplicate function in dark table’s light table, I will get three files associated with a raw image: the original raw file and two XMPs. The XMPs will differ in name by the inclusion of the character string ‘-01’, or something like that, in the file name. They will also have version number differing by 1. But today, as a result of exploring alternative methods of culling in Darktable, I have found a number of folders in my image portfolio where there are two raw images with very similar names, differing only by the inclus"
+    },
+    {
      "title": "darktable manual - looking for helping hands",
      "url": "https://discuss.pixls.us/t/darktable-manual-looking-for-helping-hands/63364",
      "author": "mino",
      "published": "2026-12-09T10:37:59+00:00",
      "summary": "My dear darktable community, I am looking for a set of helping hands to maintain darktables manual . Currently it is mainly me doing the maintenance work but time is tight. For 5.8 there are still quite a number of PRs to be documented. If you are well versed with darktable, have some time on your hands and feel like giving back to the darktable-project I’d be very happy about help with the changes that still need to be documented for 5.8 (see the guide on how to work on the manual) and long term someone who has a bit of time every now and then to document, review PRs and take care of dtdocs u"
-    },
-    {
-     "title": "Spektrafilm with portable darktable for Windows",
-     "url": "https://discuss.pixls.us/t/spektrafilm-with-portable-darktable-for-windows/63292",
-     "author": "Cranky",
-     "published": "2026-12-07T12:38:52+00:00",
-     "summary": "I am trying to get a portable version of darktable for Windows to run spektrafilm. My understanding is that the spektrafilm data needs to be located within config\\spektrafilm\\packs\\ or manually placed in config\\spektrafilm\\ When I try this, the data is not seen by portable darktable. Instead it wants to download the data pack, which it then places in the appdata folder that relates to my installed version of darktable. Here is last night’s portable replete with the spektrafilm data. 1 post - 1 participant Read full topic"
     }
    ]
   }
