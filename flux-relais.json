@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:54:14.435166+00:00",
+ "generated_at": "2026-12-10T05:43:25.839410+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -26,13 +26,6 @@
      "author": "Cranky",
      "published": "2026-12-07T12:38:52+00:00",
      "summary": "I am trying to get a portable version of darktable for Windows to run spektrafilm. My understanding is that the spektrafilm data needs to be located within config\\spektrafilm\\packs\\ or manually placed in config\\spektrafilm\\ When I try this, the data is not seen by portable darktable. Instead it wants to download the data pack, which it then places in the appdata folder that relates to my installed version of darktable. Here is last night’s portable replete with the spektrafilm data. 1 post - 1 participant Read full topic"
-    },
-    {
-     "title": "darktable windows insider program 12/6/26",
-     "url": "https://discuss.pixls.us/t/darktable-windows-insider-program-12-6-26/63276",
-     "author": "wpferguson",
-     "published": "2026-12-07T01:10:14+00:00",
-     "summary": "Here’s the link to the latest weekly build of darktable 5.7, https://www.dropbox.com/scl/fi/eafta3hun5zq88x1f4s1f/darktable-5.7.0-2556.ge577330ea3-win64.exe?rlkey=tsy1tkwr019jmbvel6b1fj5h3&st=f9yzifsp&dl=0 . The list of latest changes is at Comparing 53c1be4871…e577330ea3 darktable-org/darktable · GitHub 1 post - 1 participant Read full topic"
     }
    ]
   }
