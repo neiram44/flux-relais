@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:45:36.764698+00:00",
+ "generated_at": "2026-12-11T12:02:27.915828+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Throwback Friday on darktable @ Pixls!",
+     "url": "https://discuss.pixls.us/t/throwback-friday-on-darktable-pixls/63422",
+     "author": "Masterpiga",
+     "published": "2026-12-11T07:42:48+00:00",
+     "summary": "4 posts - 4 participants Read full topic"
+    },
     {
      "title": "Image files deleted, but no skulls showing. Why?",
      "url": "https://discuss.pixls.us/t/image-files-deleted-but-no-skulls-showing-why/63411",
