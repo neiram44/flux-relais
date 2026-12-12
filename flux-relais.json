@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:53:07.293001+00:00",
+ "generated_at": "2026-12-12T22:12:50.696812+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,6 +14,20 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
+     "title": "Duplicates - issue (?)",
+     "url": "https://discuss.pixls.us/t/duplicates-issue/63461",
+     "author": "KrM",
+     "published": "2026-12-12T12:47:06+00:00",
+     "summary": "Hi. I know a new version of Darktable is coming out soon, but I’m currently using v5.6.2 (win 11), and I’m experiencing some odd behavior when working with duplicates - issues I haven’t been able to fully diagnose/describe. a) When I’m editing a photo that has, say, 3–4 duplicates, and I’m currently working on the third one in the filmstrip, I’ll notice after a while that the selection indicator has shifted to the first one. I have no idea when or how this happens. b) At other times, when I’m reviewing photos and versions—specifically in the context of “Play_RAW”—the duplicate files don’t load"
+    },
+    {
+     "title": "[solved] Highlight reconstruction automatically disabled in 5.7.*",
+     "url": "https://discuss.pixls.us/t/solved-highlight-reconstruction-automatically-disabled-in-5-7/63455",
+     "author": "Sulphur",
+     "published": "2026-12-12T10:28:15+00:00",
+     "summary": "With darktable nightly, on a number of my test images ‘highlight reconstruction’ is automatically disabled. How I tested: delete ~/config/darktable delete all sidecar files in the test directory start latest darktable-nightly appimage with standard settings (initial wizard closed) don’t change any preferences (except language) import test directory Afterwards the history of some images (always the same) looks like this: I couldn’t find any rule (like camera, lens, date, exposure aso) provoking this behavior. I consulted the manual but couldn’t find any hint in the module’s chapter. Any ideas? "
+    },
+    {
      "title": "parametric mask exclusive/inclusive",
      "url": "https://discuss.pixls.us/t/parametric-mask-exclusive-inclusive/63441",
      "author": "carloscabrera86",
@@ -25,7 +39,7 @@
      "url": "https://discuss.pixls.us/t/spektrafilm-cheatsheet-guide-here/63431",
      "author": "Acebone",
      "published": "2026-12-11T14:09:21+00:00",
-     "summary": "Together with gemini I developed this “cheat sheet”. I’m no export so it was meant for myself, if you have corrections or additions, say the word. No guarantee of correctness here - but to me its very helpful, it might be for you too. Spektrafilm Cheatsheet: “I Want To…” → Analog Levers A plain-English translation from what you normally reach for in darktable (Exposure, Color Balance RGB, Contrast) to the sliders in spektrafilm that get you a similar result. Note: None of these are exact digital clones — each slider tweaks a real film, enlarger, or scanner step, so it comes with its own analog"
+     "summary": "Together with gemini I developed this “cheat sheet”. I’m no expert, so it was meant for myself. If you have corrections or additions, say the word. No guarantee of correctness here - but to me its very helpful, it might be for you too. Downloadable as html, odt, pdf and asciidoctor here: darktable-spektra-cheatsheet – Google Drive I recommend the html-version for daily onscreen usage, it has a foldable table of contents. Spektrafilm Cheatsheet: “I Want To…” → Analog Levers A plain-English translation from what you normally reach for in darktable (Exposure, Color Balance RGB, Contrast) to the s"
     },
     {
      "title": "Throwback Friday on darktable @ Pixls!",
@@ -47,13 +61,6 @@
      "author": "LateJunction",
      "published": "2026-12-10T13:59:36+00:00",
      "summary": "It has been my experience, as well as my understanding, that If I use the duplicate function in dark table’s light table, I will get three files associated with a raw image: the original raw file and two XMPs. The XMPs will differ in name by the inclusion of the character string ‘-01’, or something like that, in the file name. They will also have version number differing by 1. But today, as a result of exploring alternative methods of culling in Darktable, I have found a number of folders in my image portfolio where there are two raw images with very similar names, differing only by the inclus"
-    },
-    {
-     "title": "darktable manual - looking for helping hands",
-     "url": "https://discuss.pixls.us/t/darktable-manual-looking-for-helping-hands/63364",
-     "author": "mino",
-     "published": "2026-12-09T10:37:59+00:00",
-     "summary": "My dear darktable community, I am looking for a set of helping hands to maintain darktables manual . Currently it is mainly me doing the maintenance work but time is tight. For 5.8 there are still quite a number of PRs to be documented. If you are well versed with darktable, have some time on your hands and feel like giving back to the darktable-project I’d be very happy about help with the changes that still need to be documented for 5.8 (see the guide on how to work on the manual) and long term someone who has a bit of time every now and then to document, review PRs and take care of dtdocs u"
     }
    ]
   }
