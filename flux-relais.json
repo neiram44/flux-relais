@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:02:27.915828+00:00",
+ "generated_at": "2026-12-12T05:53:07.293001+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,11 +14,25 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
+     "title": "parametric mask exclusive/inclusive",
+     "url": "https://discuss.pixls.us/t/parametric-mask-exclusive-inclusive/63441",
+     "author": "carloscabrera86",
+     "published": "2026-12-11T17:24:53+00:00",
+     "summary": "Hi guys. I’ve been struggling with drawn and parametric mask, to isolate my main subject that is this flower. I’m NOT using AI tools What i’ve noticed is that when I use inclusive option and play with parametric mask nothing happens all image use mask and all paramametrics options are activated (mask always applies in all image) If I use exclusive and I move parametrics options, in that case i can see how parametric mask works. But what i’d like is I’ve been playing with it several times to see how parametric mask works. if i use inclusive with a draw tool . Now i can see that parametric mask "
+    },
+    {
+     "title": "Spektrafilm cheatsheet / guide here",
+     "url": "https://discuss.pixls.us/t/spektrafilm-cheatsheet-guide-here/63431",
+     "author": "Acebone",
+     "published": "2026-12-11T14:09:21+00:00",
+     "summary": "Together with gemini I developed this “cheat sheet”. I’m no export so it was meant for myself, if you have corrections or additions, say the word. No guarantee of correctness here - but to me its very helpful, it might be for you too. Spektrafilm Cheatsheet: “I Want To…” → Analog Levers A plain-English translation from what you normally reach for in darktable (Exposure, Color Balance RGB, Contrast) to the sliders in spektrafilm that get you a similar result. Note: None of these are exact digital clones — each slider tweaks a real film, enlarger, or scanner step, so it comes with its own analog"
+    },
+    {
      "title": "Throwback Friday on darktable @ Pixls!",
      "url": "https://discuss.pixls.us/t/throwback-friday-on-darktable-pixls/63422",
      "author": "Masterpiga",
      "published": "2026-12-11T07:42:48+00:00",
-     "summary": "4 posts - 4 participants Read full topic"
+     "summary": "5 posts - 5 participants Read full topic"
     },
     {
      "title": "Image files deleted, but no skulls showing. Why?",
