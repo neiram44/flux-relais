@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:56:16.787894+00:00",
+ "generated_at": "2026-12-14T17:27:24.677026+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "darktable windows insider program 12/13/26",
+     "url": "https://discuss.pixls.us/t/darktable-windows-insider-program-12-13-26/63518",
+     "author": "wpferguson",
+     "published": "2026-12-14T02:09:47+00:00",
+     "summary": "Here’s the link to the latest weekly build of darktable 5.7, https://www.dropbox.com/scl/fi/kkx7nfzj94ow7vftmwf9u/darktable-5.7.0-2656.g932be3daa0-win64.exe?rlkey=h8miuox7hvcdc65we06fzqifz&st=1apyr8e9&dl=0 . The list of latest changes is at Comparing e577330ea3…932be3daa0 darktable-org/darktable · GitHub 1 post - 1 participant Read full topic"
+    },
     {
      "title": "Tag import from csv to darktable including image assignment",
      "url": "https://discuss.pixls.us/t/tag-import-from-csv-to-darktable-including-image-assignment/63504",
@@ -40,27 +47,6 @@
      "author": "Sulphur",
      "published": "2026-12-12T10:28:15+00:00",
      "summary": "With darktable nightly, on a number of my test images ‘highlight reconstruction’ is automatically disabled. How I tested: delete ~/config/darktable delete all sidecar files in the test directory start latest darktable-nightly appimage with standard settings (initial wizard closed) don’t change any preferences (except language) import test directory Afterwards the history of some images (always the same) looks like this: I couldn’t find any rule (like camera, lens, date, exposure aso) provoking this behavior. I consulted the manual but couldn’t find any hint in the module’s chapter. Any ideas? "
-    },
-    {
-     "title": "parametric mask exclusive/inclusive",
-     "url": "https://discuss.pixls.us/t/parametric-mask-exclusive-inclusive/63441",
-     "author": "carloscabrera86",
-     "published": "2026-12-11T17:24:53+00:00",
-     "summary": "Hi guys. I’ve been struggling with drawn and parametric mask, to isolate my main subject that is this flower. I’m NOT using AI tools What i’ve noticed is that when I use inclusive option and play with parametric mask nothing happens all image use mask and all paramametrics options are activated (mask always applies in all image) If I use exclusive and I move parametrics options, in that case i can see how parametric mask works. But what i’d like is I’ve been playing with it several times to see how parametric mask works. if i use inclusive with a draw tool . Now i can see that parametric mask "
-    },
-    {
-     "title": "Spektrafilm cheatsheet / guide here",
-     "url": "https://discuss.pixls.us/t/spektrafilm-cheatsheet-guide-here/63431",
-     "author": "Acebone",
-     "published": "2026-12-11T14:09:21+00:00",
-     "summary": "Together with gemini I developed this “cheat sheet”. I’m no expert, so it was meant for myself. If you have corrections or additions, say the word. No guarantee of correctness here - but to me its very helpful, it might be for you too. Downloadable as html, odt, pdf and asciidoctor here: darktable-spektra-cheatsheet – Google Drive I recommend the html-version for daily onscreen usage, it has a foldable table of contents. Spektrafilm Cheatsheet: “I Want To…” → Analog Levers A plain-English translation from what you normally reach for in darktable (Exposure, Color Balance RGB, Contrast) to the s"
-    },
-    {
-     "title": "Throwback Friday on darktable @ Pixls!",
-     "url": "https://discuss.pixls.us/t/throwback-friday-on-darktable-pixls/63422",
-     "author": "Masterpiga",
-     "published": "2026-12-11T07:42:48+00:00",
-     "summary": "5 posts - 5 participants Read full topic"
     }
    ]
   }
