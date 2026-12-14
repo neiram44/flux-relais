@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:41:12.843653+00:00",
+ "generated_at": "2026-12-14T01:56:16.787894+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,20 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Tag import from csv to darktable including image assignment",
+     "url": "https://discuss.pixls.us/t/tag-import-from-csv-to-darktable-including-image-assignment/63504",
+     "author": "ulrich",
+     "published": "2026-12-13T17:11:12+00:00",
+     "summary": "Having used Rawtherapee for some years, I now had a closer look at Darktable (5.6.2) and there are quite some features I really like! It seems that the tagging features for example could completely replace Digikam, which I was only using for that at the end. But what I need is a migration of a few thousand tags. Standard import does not do the job, because I used to tag the jpg files, not the DNG files (seems that was not the best idea…). and now want to switch to DNG file tagging. With the help of exiftool and some bash scripting, I created a csv file with the tags, DNG file name and director"
+    },
+    {
+     "title": "dark table vi.po",
+     "url": "https://discuss.pixls.us/t/dark-table-vi-po/63496",
+     "author": "nguy_n_Hung",
+     "published": "2026-12-13T11:40:09+00:00",
+     "summary": "Hello darktable team, Thank you for your incredible work on developing and maintaining darktable. It is a powerful, open-source RAW workflow application that is gaining growing interest among photographers in Vietnam. I would like to propose adding Vietnamese ( vi ) language support to the user interface. Because darktable contains many specialized photography and color-grading terms, having an official Vietnamese translation would make the software much more accessible to Vietnamese users and help expand the local community. Could you please let me know how we can initiate the Vietnamese tran"
+    },
     {
      "title": "Duplicates - issue (?)",
      "url": "https://discuss.pixls.us/t/duplicates-issue/63461",
@@ -47,20 +61,6 @@
      "author": "Masterpiga",
      "published": "2026-12-11T07:42:48+00:00",
      "summary": "5 posts - 5 participants Read full topic"
-    },
-    {
-     "title": "Image files deleted, but no skulls showing. Why?",
-     "url": "https://discuss.pixls.us/t/image-files-deleted-but-no-skulls-showing-why/63411",
-     "author": "LateJunction",
-     "published": "2026-12-10T16:20:28+00:00",
-     "summary": "While experimenting with a third-party application for culling images in dark table, I found a situation where images were deleted, on purpose, from my hard drive outside of darktable with darktable still running. I then closed darktable and started it again. It did not show any skulls, in lighttable but, as expected, when I tried to carry out any darkroom operations on the deleted images, (whose thumbnails still show in lighttable), I got a message that the image file was not available. I do not understand why no skulls were shown in lighttable. What have I not understood properly? 7 posts - "
-    },
-    {
-     "title": "Problem with understanding duplicate images in darktable",
-     "url": "https://discuss.pixls.us/t/problem-with-understanding-duplicate-images-in-darktable/63407",
-     "author": "LateJunction",
-     "published": "2026-12-10T13:59:36+00:00",
-     "summary": "It has been my experience, as well as my understanding, that If I use the duplicate function in dark table’s light table, I will get three files associated with a raw image: the original raw file and two XMPs. The XMPs will differ in name by the inclusion of the character string ‘-01’, or something like that, in the file name. They will also have version number differing by 1. But today, as a result of exploring alternative methods of culling in Darktable, I have found a number of folders in my image portfolio where there are two raw images with very similar names, differing only by the inclus"
     }
    ]
   }
