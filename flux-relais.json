@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:58:35.419558+00:00",
+ "generated_at": "2026-12-16T17:58:10.411065+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -21,32 +21,11 @@
      "summary": "Why image exported with AdobeRGB profile looks different to one with sRGB profile, even thought vectorscope and waveform shows that all colors are within sRGB gamut? I’d expect them to look identical when viewed in color managed software. AdobeRGB version gets slightly cooler greens and looks closer to Darktable’s preview than sRGB one. The difference should be noticeable on the screenshots if you click back and forth. sRGB AdobeRGB Darktable preview I’ve also tried the same with test pattern and got even more interesting results. sRGB AdobeRGB Darktable preview It’s harder to see difference i"
     },
     {
-     "title": "AdobeRGB and sRGB export profile issue",
-     "url": "https://discuss.pixls.us/t/adobergb-and-srgb-export-profile-issue/63548",
-     "author": "Mikh_B3d",
-     "published": "2026-12-15T10:58:48+00:00",
-     "summary": "(topic deleted by author) 1 post - 1 participant Read full topic"
-    },
-    {
      "title": "darktable windows insider program 12/13/26",
      "url": "https://discuss.pixls.us/t/darktable-windows-insider-program-12-13-26/63518",
      "author": "wpferguson",
      "published": "2026-12-14T02:09:47+00:00",
      "summary": "Here’s the link to the latest weekly build of darktable 5.7, https://www.dropbox.com/scl/fi/kkx7nfzj94ow7vftmwf9u/darktable-5.7.0-2656.g932be3daa0-win64.exe?rlkey=h8miuox7hvcdc65we06fzqifz&st=1apyr8e9&dl=0 . The list of latest changes is at Comparing e577330ea3…932be3daa0 darktable-org/darktable · GitHub 1 post - 1 participant Read full topic"
-    },
-    {
-     "title": "Tag import from csv to darktable including image assignment",
-     "url": "https://discuss.pixls.us/t/tag-import-from-csv-to-darktable-including-image-assignment/63504",
-     "author": "ulrich",
-     "published": "2026-12-13T17:11:12+00:00",
-     "summary": "Having used Rawtherapee for some years, I now had a closer look at Darktable (5.6.2) and there are quite some features I really like! It seems that the tagging features for example could completely replace Digikam, which I was only using for that at the end. But what I need is a migration of a few thousand tags. Standard import does not do the job, because I used to tag the jpg files, not the DNG files (seems that was not the best idea…). and now want to switch to DNG file tagging. With the help of exiftool and some bash scripting, I created a csv file with the tags, DNG file name and director"
-    },
-    {
-     "title": "dark table vi.po",
-     "url": "https://discuss.pixls.us/t/dark-table-vi-po/63496",
-     "author": "nguy_n_Hung",
-     "published": "2026-12-13T11:40:09+00:00",
-     "summary": "Hello darktable team, Thank you for your incredible work on developing and maintaining darktable. It is a powerful, open-source RAW workflow application that is gaining growing interest among photographers in Vietnam. I would like to propose adding Vietnamese ( vi ) language support to the user interface. Because darktable contains many specialized photography and color-grading terms, having an official Vietnamese translation would make the software much more accessible to Vietnamese users and help expand the local community. Could you please let me know how we can initiate the Vietnamese tran"
     }
    ]
   }
