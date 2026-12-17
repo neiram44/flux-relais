@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:05:41.649737+00:00",
+ "generated_at": "2026-12-17T05:53:29.683426+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -19,13 +19,6 @@
      "author": "Mikh_B3d",
      "published": "2026-12-15T11:33:51+00:00",
      "summary": "Why image exported with AdobeRGB profile looks different to one with sRGB profile, even thought vectorscope and waveform shows that all colors are within sRGB gamut? I’d expect them to look identical when viewed in color managed software. AdobeRGB version gets slightly cooler greens and looks closer to Darktable’s preview than sRGB one. The difference should be noticeable on the screenshots if you click back and forth. sRGB AdobeRGB Darktable preview I’ve also tried the same with test pattern and got even more interesting results. sRGB AdobeRGB Darktable preview It’s harder to see difference i"
-    },
-    {
-     "title": "darktable windows insider program 12/13/26",
-     "url": "https://discuss.pixls.us/t/darktable-windows-insider-program-12-13-26/63518",
-     "author": "wpferguson",
-     "published": "2026-12-14T02:09:47+00:00",
-     "summary": "Here’s the link to the latest weekly build of darktable 5.7, https://www.dropbox.com/scl/fi/kkx7nfzj94ow7vftmwf9u/darktable-5.7.0-2656.g932be3daa0-win64.exe?rlkey=h8miuox7hvcdc65we06fzqifz&st=1apyr8e9&dl=0 . The list of latest changes is at Comparing e577330ea3…932be3daa0 darktable-org/darktable · GitHub 1 post - 1 participant Read full topic"
     }
    ]
   }
