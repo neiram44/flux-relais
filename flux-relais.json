@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:37:45.504247+00:00",
+ "generated_at": "2026-12-18T16:15:24.494600+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,11 +14,18 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
-     "title": "AdobeRGB and sRGB export profile issues",
-     "url": "https://discuss.pixls.us/t/adobergb-and-srgb-export-profile-issues/63550",
-     "author": "Mikh_B3d",
-     "published": "2026-12-15T11:33:51+00:00",
-     "summary": "Why image exported with AdobeRGB profile looks different to one with sRGB profile, even thought vectorscope and waveform shows that all colors are within sRGB gamut? I’d expect them to look identical when viewed in color managed software. AdobeRGB version gets slightly cooler greens and looks closer to Darktable’s preview than sRGB one. The difference should be noticeable on the screenshots if you click back and forth. sRGB AdobeRGB Darktable preview I’ve also tried the same with test pattern and got even more interesting results. sRGB AdobeRGB Darktable preview It’s harder to see difference i"
+     "title": "Halide darktable Computation Backend",
+     "url": "https://discuss.pixls.us/t/halide-darktable-computation-backend/63658",
+     "author": "yikerman",
+     "published": "2026-12-18T15:38:30+00:00",
+     "summary": "TLDR: CPU is vastly better than master manual CPU kernels, and GPU is roughly on-par with Slang with less vram. download at: GitHub Release Darktable nightly build 20261217 · yikerman/darktable This is a nightly build of Darktable. You can use this if you want to try new features without waiting for releases. From time to time, in development builds, old difficult-to-reproduce bugs are fi... Theoretically Halide is a better fit for ISP programs, as it is designed for it, had seen production in Adobe and emits efficient CPU code, implying single source for both CPU and heterogeneous computing d"
+    },
+    {
+     "title": "Look, Darktable is famous (Chip magazine)",
+     "url": "https://discuss.pixls.us/t/look-darktable-is-famous-chip-magazine/63656",
+     "author": "Vente",
+     "published": "2026-12-18T14:21:22+00:00",
+     "summary": "So I looked at the front page of a Czech computer magazine called Chip and had one of the articles get my attention: “Top 100 open source software” And immediately went to look what I’d find there. And would you look at that: They mention Darktable!! It’s just a single paragraph (among other software) mentioning that it’s a non-destructive RAW photo developer, but nonetheless it’s great to see the mainstream media recognize FOSS. 4 posts - 3 participants Read full topic"
     }
    ]
   }
