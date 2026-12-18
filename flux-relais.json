@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:15:24.494600+00:00",
+ "generated_at": "2026-12-18T20:35:53.936371+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,11 +14,18 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
-     "title": "Halide darktable Computation Backend",
-     "url": "https://discuss.pixls.us/t/halide-darktable-computation-backend/63658",
+     "title": "POC Optical Bloom & Glow",
+     "url": "https://discuss.pixls.us/t/poc-optical-bloom-glow/63659",
+     "author": "Christian-B",
+     "published": "2026-12-18T16:26:09+00:00",
+     "summary": "Optical Bloom & Glow opticalbloom is a creative scene-referred module for Libre DT-Lab / darktable. Starting from the highlights of a linear scene, it simulates optical lens diffusion: soft bloom, atmospheric glow, film-like halation, diffraction stars, flare ghosts and light trails. Unlike an effect applied to an already tone-mapped image, the module works in linear RGB before final rendering. The effects remain consistent with the scene’s dynamic range, blend naturally with other modules, and are available on both CPU and OpenCL. Source and diffusion The module first extracts highlights abov"
+    },
+    {
+     "title": "[Testers wanted] Halide darktable Computation Backend",
+     "url": "https://discuss.pixls.us/t/testers-wanted-halide-darktable-computation-backend/63658",
      "author": "yikerman",
      "published": "2026-12-18T15:38:30+00:00",
-     "summary": "TLDR: CPU is vastly better than master manual CPU kernels, and GPU is roughly on-par with Slang with less vram. download at: GitHub Release Darktable nightly build 20261217 · yikerman/darktable This is a nightly build of Darktable. You can use this if you want to try new features without waiting for releases. From time to time, in development builds, old difficult-to-reproduce bugs are fi... Theoretically Halide is a better fit for ISP programs, as it is designed for it, had seen production in Adobe and emits efficient CPU code, implying single source for both CPU and heterogeneous computing d"
+     "summary": "TLDR: CPU is vastly better than master manual CPU kernels, and GPU is roughly on-par with Slang with less vram. download at: GitHub Release Darktable nightly build 20261218 · yikerman/darktable This is a nightly build of Darktable. You can use this if you want to try new features without waiting for releases. From time to time, in development builds, old difficult-to-reproduce bugs are fi... Also Cf. Testers wanted: experimental Slang GPU path for darktable (Metal/Vulkan) Theoretically Halide is a better fit for ISP programs, as it is designed for it, had seen production in Adobe and emits eff"
     },
     {
      "title": "Look, Darktable is famous (Chip magazine)",
