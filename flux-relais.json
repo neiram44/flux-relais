@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:12:56.902040+00:00",
+ "generated_at": "2026-12-19T12:13:41.227428+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,20 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "spektrafilm presets wildly change brightness",
+     "url": "https://discuss.pixls.us/t/spektrafilm-presets-wildly-change-brightness/63679",
+     "author": "kofa",
+     "published": "2026-12-19T08:31:36+00:00",
+     "summary": "I don’t use spektrafilm , but the few times I tried it left me thoroughly confused. Normally, our tone mappers keep mid-greys and alter the rest. AgX, sigmoid, filmic But if I decide to switch from one spektrafilm preset to another, brightness ends up completely different. I would have expected the same midtones, with different contrast, different colour etc. spektrafilm default, film → portrait preset, look → foliage preset, look → vivid preset Is this intentional? 1 post - 1 participant Read full topic"
+    },
+    {
+     "title": "Auto-crop for film scans in darktable",
+     "url": "https://discuss.pixls.us/t/auto-crop-for-film-scans-in-darktable/63677",
+     "author": "Miha_Pece",
+     "published": "2026-12-19T07:31:00+00:00",
+     "summary": "I’m probably addressing darktable users who regularly scan analog photos with a digital camera. My question: would you find it useful if the crop module had the ability to automatically detect the edges of an analog image? Maybe it would even have the option to include a thin strip of unexposed film around the frame (a “crop with meat”, as we call it). I would use such functionality for a quick preview of photos, but for final processing I would of course always switch to manual corrections. Therefore, perfect accuracy would not be a necessary condition. Such ideas have already appeared on thi"
+    },
     {
      "title": "Anamorphic lenses and the \"picker\"",
      "url": "https://discuss.pixls.us/t/anamorphic-lenses-and-the-picker/63667",
