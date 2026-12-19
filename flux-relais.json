@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:13:41.227428+00:00",
+ "generated_at": "2026-12-19T17:08:34.323924+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,11 +14,11 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
-     "title": "spektrafilm presets wildly change brightness",
-     "url": "https://discuss.pixls.us/t/spektrafilm-presets-wildly-change-brightness/63679",
+     "title": "[answered] spektrafilm presets wildly change brightness",
+     "url": "https://discuss.pixls.us/t/answered-spektrafilm-presets-wildly-change-brightness/63679",
      "author": "kofa",
      "published": "2026-12-19T08:31:36+00:00",
-     "summary": "I don’t use spektrafilm , but the few times I tried it left me thoroughly confused. Normally, our tone mappers keep mid-greys and alter the rest. AgX, sigmoid, filmic But if I decide to switch from one spektrafilm preset to another, brightness ends up completely different. I would have expected the same midtones, with different contrast, different colour etc. spektrafilm default, film → portrait preset, look → foliage preset, look → vivid preset Is this intentional? 1 post - 1 participant Read full topic"
+     "summary": "I don’t use spektrafilm , but the few times I tried it left me thoroughly confused. Normally, our tone mappers keep mid-greys and alter the rest. AgX, sigmoid, filmic But if I decide to switch from one spektrafilm preset to another, brightness ends up completely different. I would have expected the same midtones, with different contrast, different colour etc. => answer: consider them as effects spektrafilm default, film → portrait preset, look → foliage preset, look → vivid preset Is this intentional? 7 posts - 3 participants Read full topic"
     },
     {
      "title": "Auto-crop for film scans in darktable",
