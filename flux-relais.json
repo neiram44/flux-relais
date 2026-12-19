@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:35:53.936371+00:00",
+ "generated_at": "2026-12-19T00:30:30.631828+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Anamorphic lenses and the \"picker\"",
+     "url": "https://discuss.pixls.us/t/anamorphic-lenses-and-the-picker/63667",
+     "author": "A_Loewe",
+     "published": "2026-12-18T22:08:19+00:00",
+     "summary": "I have been using darktable as my primary raw editor for 5 years and have found it to very capable even if the learning curve can be somewhat steep. I have been using some anamorphic lenses of late and have incured an issue with selecting the whole image with the picker tool for automatically adjusting the levels in my images after having used the scale pixels module. I am also unable to select the anything out of the top left two thirds ish. I have been able to work around this by turning the scale pixels module off for picking white balance etc. Initially but I am unsure as to whether I have"
+    },
     {
      "title": "POC Optical Bloom & Glow",
      "url": "https://discuss.pixls.us/t/poc-optical-bloom-glow/63659",
