@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:20:17.850211+00:00",
+ "generated_at": "2026-12-20T23:35:00.453828+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "anybody printing from Darktable?",
+     "url": "https://discuss.pixls.us/t/anybody-printing-from-darktable/63730",
+     "author": "GianLuca",
+     "published": "2026-12-20T19:49:43+00:00",
+     "summary": "Hello All, I have a Linux workstation, with Darktable, Gimp, and Turboprint. I used to edit in DT, export a .tiff, import in Gimp, scale sharpen and Turboprint. I tried to skip the Gimp step, but the prints from DT come out dull and less saturated. The monitor, and the paper are profiled, the tiff is Adobe RGB and treated so by Gimp and Turboprint. I know I could just follow the ‘old’ route if I get better results, but I’m puzzled. 1 post - 1 participant Read full topic"
+    },
     {
      "title": "[answered] spektrafilm presets wildly change brightness",
      "url": "https://discuss.pixls.us/t/answered-spektrafilm-presets-wildly-change-brightness/63679",
