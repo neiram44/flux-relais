@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:35:00.453828+00:00",
+ "generated_at": "2026-12-21T05:41:43.309349+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,11 +14,18 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
+     "title": "darktable windows insider program 12/20/26",
+     "url": "https://discuss.pixls.us/t/darktable-windows-insider-program-12-20-26/63744",
+     "author": "wpferguson",
+     "published": "2026-12-21T05:34:04+00:00",
+     "summary": "Here’s the link to the latest weekly build of darktable 5.7, https://www.dropbox.com/scl/fi/xmcp1qmzopamtcmcjf0wb/darktable-5.7.0-2761.gbc1c87af7a-win64.exe?rlkey=c7g64x6jnucpvp7fuilw0rkmr&st=1mifdv5h&dl=0 . The list of latest changes is at Comparing 932be3daa0…bc1c87af7a darktable-org/darktable · GitHub . This is equivalent to tomorrows release of darktable 5.8. 1 post - 1 participant Read full topic"
+    },
+    {
      "title": "anybody printing from Darktable?",
      "url": "https://discuss.pixls.us/t/anybody-printing-from-darktable/63730",
      "author": "GianLuca",
      "published": "2026-12-20T19:49:43+00:00",
-     "summary": "Hello All, I have a Linux workstation, with Darktable, Gimp, and Turboprint. I used to edit in DT, export a .tiff, import in Gimp, scale sharpen and Turboprint. I tried to skip the Gimp step, but the prints from DT come out dull and less saturated. The monitor, and the paper are profiled, the tiff is Adobe RGB and treated so by Gimp and Turboprint. I know I could just follow the ‘old’ route if I get better results, but I’m puzzled. 1 post - 1 participant Read full topic"
+     "summary": "Hello All, I have a Linux workstation, with Darktable, Gimp, and Turboprint. I used to edit in DT, export a .tiff, import in Gimp, scale sharpen and Turboprint. I tried to skip the Gimp step, but the prints from DT come out dull and less saturated. The monitor, and the paper are profiled, the tiff is Adobe RGB and treated so by Gimp and Turboprint. I know I could just follow the ‘old’ route if I get better results, but I’m puzzled. 5 posts - 5 participants Read full topic"
     },
     {
      "title": "[answered] spektrafilm presets wildly change brightness",
