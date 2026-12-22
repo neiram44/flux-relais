@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:37:49.015659+00:00",
+ "generated_at": "2026-12-22T19:20:21.884198+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -14,6 +14,41 @@
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
     {
+     "title": "Add a keyboard shortcut to CollectHelper LUA (collect: folder)",
+     "url": "https://discuss.pixls.us/t/add-a-keyboard-shortcut-to-collecthelper-lua-collect-folder/63833",
+     "author": "manu",
+     "published": "2026-12-22T15:33:06+00:00",
+     "summary": "Hi, I find the CollectHelper LUA script “ collect: folder ” feature very usefull to switch to a folder when in the lighttable you’re screening photos resulting from another collection type and need to see more from the same set as a selected photo. I was wondering if there was some possibility to assign this “ collect: folder ” button in the actions on selections module to a keyboard shortcut. When I follow the recommended method, I see no way to do it. Here’s what I get: So, is there anything I could do to assign a keyboard shortcut to this feature? 5 posts - 4 participants Read full topic"
+    },
+    {
+     "title": "Troubleshooting laggy menu behaviour in 5.8",
+     "url": "https://discuss.pixls.us/t/troubleshooting-laggy-menu-behaviour-in-5-8/63832",
+     "author": "beecham",
+     "published": "2026-12-22T15:12:02+00:00",
+     "summary": "Hey all I’ve just updated to 5.8. Excited to get using it, but I’ve noticed that the menus are all of a sudden a little laggy and ‘hit and miss’ if a module expands when I click on it. I’ve rebooted my Mac Mini M4, but it’s still doing the same, and I wondered if anyone is experiencing the same thing? If there’s maybe a corruption somewhere, I’m more than happy to uninstall and re-install, as I don’t use the DAM within Darktable, so I won’t lost that much. Maybe a setting or two that I can change again. But, yeah, weird behaviour. I can click on a couple of modules and they expand fine. Then I"
+    },
+    {
+     "title": "dt 5.8.0 Windows 11Pro print color correction problem",
+     "url": "https://discuss.pixls.us/t/dt-5-8-0-windows-11pro-print-color-correction-problem/63824",
+     "author": "Omar_Lopez",
+     "published": "2026-12-22T12:42:37+00:00",
+     "summary": "First thanks to developers for finally adding print module for Windows. But I found that my printer profiles are not working at all with dt. I tried several settings, including different paper and profile, still the same brown color image results (see the photo). In the top of the photo is a print uning Canon DPP with profile color correction and below the same RR paper and profile using dt. My conclusion is dt is not doing the profile color correction because this brown color is the same I got when sending the image to the printer with no color correction. As far as I know this is affecting o"
+    },
+    {
+     "title": "saturation curve: small tip for dramatic skies",
+     "url": "https://discuss.pixls.us/t/saturation-curve-small-tip-for-dramatic-skies/63817",
+     "author": "kofa",
+     "published": "2026-12-22T11:46:02+00:00",
+     "summary": "use the brilliance tab to brighten less saturated, darken more saturated areas before: after: enable the guided filter to avoid increasing noise before: after: 1 post - 1 participant Read full topic"
+    },
+    {
+     "title": "dt 5.8 - slow capture sharpen on my Ubuntu 24.04",
+     "url": "https://discuss.pixls.us/t/dt-5-8-slow-capture-sharpen-on-my-ubuntu-24-04/63816",
+     "author": "AdamD",
+     "published": "2026-12-22T11:42:53+00:00",
+     "summary": "I created a new topic hoping for some help . After moving from dt 5.6 to 5.8 I noticed the following problem. It takes more time to load an image into darkroom than in 5.6. The difference is not very significant with 20Mpx, but I have one photo 80Mpx and it takes around 1-2 minutes to open it in darkroom. It was definitely not the case in 5.6. Once loaded into darkroom, I can work with the 80Mpx file almost normally and seeing it in 100% poses no problem. However, the snapshot feature is unusable as the system becomes very slow and suggests quitting dt. With 20Mpx, it seems ok, but still sligh"
+    },
+    {
      "title": "Snapshot dividing line color",
      "url": "https://discuss.pixls.us/t/snapshot-dividing-line-color/63806",
      "author": "Cranky",
@@ -25,14 +60,14 @@
      "url": "https://discuss.pixls.us/t/vibe-coded-dof-simulator-with-tilt/63774",
      "author": "vfonov",
      "published": "2026-12-21T20:09:10+00:00",
-     "summary": "I vibecoded a module for darktable, that uses an open-source model to estimate depth field, and then simulates out-of-focus blurring with arbitratry focusing plane, simulating a tilt lens. Is there any interest in such modules among community? General example how it works: A couple of examples of appplication: Source DOF simulation, plane passing trough two horses heads + B&W conversion Cropped and B&W converted original image: With shallow DOF passing through faces: 9 posts - 5 participants Read full topic"
+     "summary": "I vibecoded a module for darktable, that uses an open-source model to estimate depth field, and then simulates out-of-focus blurring with arbitratry focusing plane, simulating a tilt lens. Is there any interest in such modules among community? General example how it works: A couple of examples of appplication: Source DOF simulation, plane passing trough two horses heads + B&W conversion Cropped and B&W converted original image: With shallow DOF passing through faces: 12 posts - 7 participants Read full topic"
     },
     {
      "title": "versio Windows Darktable 5.8, falta arxiu español",
      "url": "https://discuss.pixls.us/t/versio-windows-darktable-5-8-falta-arxiu-espanol/63769",
      "author": "Gerardremendo",
      "published": "2026-12-21T17:00:24+00:00",
-     "summary": "FRIENDS, It’s possible that the Spanish translation hasn’t been uploaded. It doesn’t appear in my preferences. 2 posts - 2 participants Read full topic"
+     "summary": "FRIENDS, It’s possible that the Spanish translation hasn’t been uploaded. It doesn’t appear in my preferences. 3 posts - 3 participants Read full topic"
     },
     {
      "title": "It won't install. Ubuntu 26.04",
@@ -42,11 +77,11 @@
      "summary": "sudo apt install darktable Solving dependencies… Error! Some packages could not be installed. This may mean that you have requested an impossible situation or if you are using the unstable distribution that some required packages have not yet been created or been moved out of Incoming. The following information may help to resolve the situation: Unsatisfied dependencies: darktable : Depends: libexiv2-27 (>= 0.27.5) but it is not installable Depends: libicu74 (>= 74.1-1~) but it is not installable Depends: libjxl0.7 (>= 0.7.0) but it is not installable Depends: libportmidi0 but it is not instal"
     },
     {
-     "title": "After updating to DT5.8: Have the export presets disappeared?",
-     "url": "https://discuss.pixls.us/t/after-updating-to-dt5-8-have-the-export-presets-disappeared/63765",
+     "title": "[answered] After updating to DT5.8: Have the export presets disappeared?",
+     "url": "https://discuss.pixls.us/t/answered-after-updating-to-dt5-8-have-the-export-presets-disappeared/63765",
      "author": "julibito",
      "published": "2026-12-21T16:24:02+00:00",
-     "summary": "After updating to DT 5.8 today, my export presets have disappeared. I can’t find any exports in Multi-Export either. This applies to both the export modules on the lighttable and in the darkroom. Am I the only one experiencing this problem? How can I get my presets back? Working with Linux Mint and updated from DT 5.6 and I use the AppImage. Thanks for further information. 2 posts - 2 participants Read full topic"
+     "summary": "After updating to DT 5.8 today, my export presets have disappeared. I can’t find any exports in Multi-Export either. This applies to both the export modules on the lighttable and in the darkroom. Am I the only one experiencing this problem? How can I get my presets back? Working with Linux Mint and updated from DT 5.6 and I use the AppImage. Thanks for further information. 5 posts - 4 participants Read full topic"
     },
     {
      "title": "darktable 5.8.0 for older macOS versions (intel: 10.15 & silicon: 11.3 and later)",
@@ -60,7 +95,7 @@
      "url": "https://discuss.pixls.us/t/darktable-5-8-released/63755",
      "author": "mino",
      "published": "2026-12-21T11:20:08+00:00",
-     "summary": "darktable – 21 Dec 26 darktable 5.8.0 released We’re proud to announce the new feature release of darktable, 5.8.0! The github release is here: https://github.com/darktable-org/darktable/releases/tag/release-5.8.0. To build from source, do not use the autogenerated tarball provided by GitHub on... Thank you so much to everyone who contributed to this release. There are some seriously impressive and fun new features. ( @Pascal_Obry that is one cool photo on the news post you released - what is that colorful section in the middle? a folder with colorful paper?) 49 posts - 34 participants Read fu"
+     "summary": "darktable – 21 Dec 26 darktable 5.8.0 released We’re proud to announce the new feature release of darktable, 5.8.0! The github release is here: https://github.com/darktable-org/darktable/releases/tag/release-5.8.0. To build from source, do not use the autogenerated tarball provided by GitHub on... Thank you so much to everyone who contributed to this release. There are some seriously impressive and fun new features. ( @Pascal_Obry that is one cool photo on the news post you released - what is that colorful section in the middle? a folder with colorful paper?) 53 posts - 38 participants Read fu"
     },
     {
      "title": "darktable windows insider program 12/20/26",
