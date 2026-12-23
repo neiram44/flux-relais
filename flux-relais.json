@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:58:09.479953+00:00",
+ "generated_at": "2026-12-23T20:42:15.056548+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,34 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "droidtable: darktable for android",
+     "url": "https://discuss.pixls.us/t/droidtable-darktable-for-android/63873",
+     "author": "droidtable",
+     "published": "2026-12-23T19:25:37+00:00",
+     "summary": "Hello Community, this is my first time in this forum at all but I think that this is also the right place to present my project. In the past I always thought of a way on how I would be able to edit my raw files on an android device. But I had never seen a working solution. A few weeks ago I started playing around and with the help of AI I wanted to know what is needed to get darktable running on android. The biggest issue is gtk. So I checked if it would be possible to get a darktable build without gtk. Luckily my tests were promising and so I continued. I added a really simple UI and started "
+    },
+    {
+     "title": "Meet the new white balancing workflow",
+     "url": "https://discuss.pixls.us/t/meet-the-new-white-balancing-workflow/63870",
+     "author": "system",
+     "published": "2026-12-23T17:49:29+00:00",
+     "summary": "Two modules in darktable’s early pipeline have an opinion about the light’s color in your scene: white balance and color calibration . Their interaction can be hard to follow, because what happens between them (and inside the modules in between) is fairly involved. This post tells the story of how we got here, why the new mode is worth switching to, and gives practical, opinionated advice on how to white balance in darktable. If you just want the quick tips, scroll down . If you want to understand the setup: buckle up. This is a companion discussion topic for the original entry at https://www."
+    },
+    {
+     "title": "Lua script missing?",
+     "url": "https://discuss.pixls.us/t/lua-script-missing/63868",
+     "author": "stuntflyer",
+     "published": "2026-12-23T17:09:23+00:00",
+     "summary": "official/share_raw_xmp - create a zip file containing the selected RAW and it’s accompanying XMP file and place it in the downloads folder so that it may be attached to an issue. Can’t seem to find this in 5.8 release. Win 11 25H2 2 posts - 2 participants Read full topic"
+    },
+    {
+     "title": "darktable 5.8 - way to change the default mask operator?",
+     "url": "https://discuss.pixls.us/t/darktable-5-8-way-to-change-the-default-mask-operator/63864",
+     "author": "akgt94",
+     "published": "2026-12-23T15:03:08+00:00",
+     "summary": "I’ve done a couple of edits in 5.8. I find that the default mask operator is union, but that’s not what I want. Pre-5.8 when you use drawn and parametric masks, the operator was intersection(?). On the 5.8 edits I’ve done, that’s the operator that I had to switch to. I was poking around and haven’t found a way to change the default mask operator. The way I’ve been using darktable, I haven’t found a use case where I’d want the union operator to be the default. I’ve had some challenging photos where complex mask booleans would have been helpful, but that’s an edge case for me. 10 posts - 6 parti"
+    },
     {
      "title": "Youtubers, please study the material before you present it",
      "url": "https://discuss.pixls.us/t/youtubers-please-study-the-material-before-you-present-it/63852",
@@ -32,7 +60,7 @@
      "url": "https://discuss.pixls.us/t/add-a-keyboard-shortcut-to-collecthelper-lua-collect-folder/63833",
      "author": "manu",
      "published": "2026-12-22T15:33:06+00:00",
-     "summary": "Hi, I find the CollectHelper LUA script “ collect: folder ” feature very usefull to switch to a folder when in the lighttable you’re screening photos resulting from another collection type and need to see more from the same set as a selected photo. I was wondering if there was some possibility to assign this “ collect: folder ” button in the actions on selections module to a keyboard shortcut. When I follow the recommended method, I see no way to do it. Here’s what I get: So, is there anything I could do to assign a keyboard shortcut to this feature? 5 posts - 4 participants Read full topic"
+     "summary": "Hi, I find the CollectHelper LUA script “ collect: folder ” feature very usefull to switch to a folder when in the lighttable you’re screening photos resulting from another collection type and need to see more from the same set as a selected photo. I was wondering if there was some possibility to assign this “ collect: folder ” button in the actions on selections module to a keyboard shortcut. When I follow the recommended method, I see no way to do it. Here’s what I get: So, is there anything I could do to assign a keyboard shortcut to this feature? 7 posts - 3 participants Read full topic"
     },
     {
      "title": "Troubleshooting laggy menu behaviour in 5.8",
@@ -53,7 +81,7 @@
      "url": "https://discuss.pixls.us/t/saturation-curve-small-tip-for-dramatic-skies/63817",
      "author": "kofa",
      "published": "2026-12-22T11:46:02+00:00",
-     "summary": "use the brilliance tab to brighten less saturated, darken more saturated areas before: after: enable the guided filter to avoid increasing noise before: after: 7 posts - 4 participants Read full topic"
+     "summary": "use the brilliance tab to brighten less saturated, darken more saturated areas before: after: enable the guided filter to avoid increasing noise before: after: 8 posts - 5 participants Read full topic"
     },
     {
      "title": "dt 5.8 - slow capture sharpen on my Ubuntu 24.04",
@@ -74,7 +102,7 @@
      "url": "https://discuss.pixls.us/t/vibe-coded-dof-simulator-with-tilt/63774",
      "author": "vfonov",
      "published": "2026-12-21T20:09:10+00:00",
-     "summary": "I vibecoded a module for darktable, that uses an open-source model to estimate depth field, and then simulates out-of-focus blurring with arbitratry focusing plane, simulating a tilt lens. Is there any interest in such modules among community? General example how it works: A couple of examples of appplication: Source DOF simulation, plane passing trough two horses heads + B&W conversion Cropped and B&W converted original image: With shallow DOF passing through faces: 22 posts - 9 participants Read full topic"
+     "summary": "I vibecoded a module for darktable, that uses an open-source model to estimate depth field, and then simulates out-of-focus blurring with arbitratry focusing plane, simulating a tilt lens. Is there any interest in such modules among community? General example how it works: A couple of examples of appplication: Source DOF simulation, plane passing trough two horses heads + B&W conversion Cropped and B&W converted original image: With shallow DOF passing through faces: 23 posts - 9 participants Read full topic"
     },
     {
      "title": "versio Windows Darktable 5.8, falta arxiu español",
@@ -109,7 +137,7 @@
      "url": "https://discuss.pixls.us/t/darktable-5-8-released/63755",
      "author": "mino",
      "published": "2026-12-21T11:20:08+00:00",
-     "summary": "darktable – 21 Dec 26 darktable 5.8.0 released We’re proud to announce the new feature release of darktable, 5.8.0! The github release is here: https://github.com/darktable-org/darktable/releases/tag/release-5.8.0. To build from source, do not use the autogenerated tarball provided by GitHub on... Thank you so much to everyone who contributed to this release. There are some seriously impressive and fun new features. ( @Pascal_Obry that is one cool photo on the news post you released - what is that colorful section in the middle? a folder with colorful paper?) 55 posts - 41 participants Read fu"
+     "summary": "darktable – 21 Dec 26 darktable 5.8.0 released We’re proud to announce the new feature release of darktable, 5.8.0! The github release is here: https://github.com/darktable-org/darktable/releases/tag/release-5.8.0. To build from source, do not use the autogenerated tarball provided by GitHub on... Thank you so much to everyone who contributed to this release. There are some seriously impressive and fun new features. ( @Pascal_Obry that is one cool photo on the news post you released - what is that colorful section in the middle? a folder with colorful paper?) 57 posts - 43 participants Read fu"
     },
     {
      "title": "darktable windows insider program 12/20/26",
@@ -117,13 +145,6 @@
      "author": "wpferguson",
      "published": "2026-12-21T05:34:04+00:00",
      "summary": "Here’s the link to the latest weekly build of darktable 5.7, https://www.dropbox.com/scl/fi/xmcp1qmzopamtcmcjf0wb/darktable-5.7.0-2761.gbc1c87af7a-win64.exe?rlkey=c7g64x6jnucpvp7fuilw0rkmr&st=1mifdv5h&dl=0 . The list of latest changes is at Comparing 932be3daa0…bc1c87af7a darktable-org/darktable · GitHub . This is equivalent to tomorrows release of darktable 5.8. 1 post - 1 participant Read full topic"
-    },
-    {
-     "title": "anybody printing from Darktable?",
-     "url": "https://discuss.pixls.us/t/anybody-printing-from-darktable/63730",
-     "author": "GianLuca",
-     "published": "2026-12-20T19:49:43+00:00",
-     "summary": "Hello All, I have a Linux workstation, with Darktable, Gimp, and Turboprint. I used to edit in DT, export a .tiff, import in Gimp, scale sharpen and Turboprint. I tried to skip the Gimp step, but the prints from DT come out dull and less saturated. The monitor, and the paper are profiled, the tiff is Adobe RGB and treated so by Gimp and Turboprint. I know I could just follow the ‘old’ route if I get better results, but I’m puzzled. 6 posts - 5 participants Read full topic"
     }
    ]
   }
