@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:52:57.147914+00:00",
+ "generated_at": "2026-12-24T16:30:52.819069+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,27 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Two questions about keywords (sort by occurrences and issue>no-samples)",
+     "url": "https://discuss.pixls.us/t/two-questions-about-keywords-sort-by-occurrences-and-issue-no-samples/63890",
+     "author": "manu",
+     "published": "2026-12-24T14:43:24+00:00",
+     "summary": "Hi! Is there a way I can sort my collection by keywords occurrences, that is sorted by the number of times each keyword has been assigned to a photo? Example: Outdoor (8523) Indoor (6471) blabla (5302) etc And what is this keyword darktable > issue > no-samples? 3 posts - 2 participants Read full topic"
+    },
+    {
+     "title": "Malfunctioning history stack? [Nope.....]",
+     "url": "https://discuss.pixls.us/t/malfunctioning-history-stack-nope/63887",
+     "author": "drktbl_user",
+     "published": "2026-12-24T13:32:21+00:00",
+     "summary": "– Latest stable darktable version (5.8.0), never seen this in previous stable versions – Before I file a bug report on GitHub, I want to check if I’m the only one running into the following two issues: 1 Selecting original frequently partially resets the history stack all by itself. I’m not able to see any pattern in both when it happens (very often, but not always) and to what point in the stack it is reset. 2 No longer able to correctly reset the history stack by selecting original (if that works, see 1 ) and pressing compress history stack . The history stack is reset but some modules are n"
+    },
+    {
+     "title": "No OpenCl Support",
+     "url": "https://discuss.pixls.us/t/no-opencl-support/63886",
+     "author": "mangray",
+     "published": "2026-12-24T12:49:44+00:00",
+     "summary": "In version 5.8.0, it states that OpenCL is not supported—even though the OpenCL driver options for both Intel and Nvidia are checked. In version 5.6.2, it works perfectly. I am using the AppImage on Linux Mint 21.3. 2 posts - 2 participants Read full topic"
+    },
     {
      "title": "Windows testers wanted: faster CPU processing in darktable",
      "url": "https://discuss.pixls.us/t/windows-testers-wanted-faster-cpu-processing-in-darktable/63880",
@@ -46,7 +67,7 @@
      "url": "https://discuss.pixls.us/t/darktable-5-8-way-to-change-the-default-mask-operator/63864",
      "author": "akgt94",
      "published": "2026-12-23T15:03:08+00:00",
-     "summary": "I’ve done a couple of edits in 5.8. I find that the default mask operator is union, but that’s not what I want. Pre-5.8 when you use drawn and parametric masks, the operator was intersection(?). On the 5.8 edits I’ve done, that’s the operator that I had to switch to. I was poking around and haven’t found a way to change the default mask operator. The way I’ve been using darktable, I haven’t found a use case where I’d want the union operator to be the default. I’ve had some challenging photos where complex mask booleans would have been helpful, but that’s an edge case for me. 17 posts - 9 parti"
+     "summary": "I’ve done a couple of edits in 5.8. I find that the default mask operator is union, but that’s not what I want. Pre-5.8 when you use drawn and parametric masks, the operator was intersection(?). On the 5.8 edits I’ve done, that’s the operator that I had to switch to. I was poking around and haven’t found a way to change the default mask operator. The way I’ve been using darktable, I haven’t found a use case where I’d want the union operator to be the default. I’ve had some challenging photos where complex mask booleans would have been helpful, but that’s an edge case for me. 20 posts - 10 part"
     },
     {
      "title": "Youtubers, please study the material before you present it",
@@ -102,7 +123,7 @@
      "url": "https://discuss.pixls.us/t/vibe-coded-dof-simulator-with-tilt/63774",
      "author": "vfonov",
      "published": "2026-12-21T20:09:10+00:00",
-     "summary": "I vibecoded a module for darktable, that uses an open-source model to estimate depth field, and then simulates out-of-focus blurring with arbitratry focusing plane, simulating a tilt lens. Is there any interest in such modules among community? General example how it works: A couple of examples of appplication: Source DOF simulation, plane passing trough two horses heads + B&W conversion Cropped and B&W converted original image: With shallow DOF passing through faces: 24 posts - 9 participants Read full topic"
+     "summary": "I vibecoded a module for darktable, that uses an open-source model to estimate depth field, and then simulates out-of-focus blurring with arbitratry focusing plane, simulating a tilt lens. Is there any interest in such modules among community? General example how it works: A couple of examples of appplication: Source DOF simulation, plane passing trough two horses heads + B&W conversion Cropped and B&W converted original image: With shallow DOF passing through faces: 25 posts - 9 participants Read full topic"
     },
     {
      "title": "versio Windows Darktable 5.8, falta arxiu español",
@@ -117,27 +138,6 @@
      "author": "Denis-Andre_Desjardi",
      "published": "2026-12-21T16:55:50+00:00",
      "summary": "sudo apt install darktable Solving dependencies… Error! Some packages could not be installed. This may mean that you have requested an impossible situation or if you are using the unstable distribution that some required packages have not yet been created or been moved out of Incoming. The following information may help to resolve the situation: Unsatisfied dependencies: darktable : Depends: libexiv2-27 (>= 0.27.5) but it is not installable Depends: libicu74 (>= 74.1-1~) but it is not installable Depends: libjxl0.7 (>= 0.7.0) but it is not installable Depends: libportmidi0 but it is not instal"
-    },
-    {
-     "title": "[answered] After updating to DT5.8: Have the export presets disappeared?",
-     "url": "https://discuss.pixls.us/t/answered-after-updating-to-dt5-8-have-the-export-presets-disappeared/63765",
-     "author": "julibito",
-     "published": "2026-12-21T16:24:02+00:00",
-     "summary": "After updating to DT 5.8 today, my export presets have disappeared. I can’t find any exports in Multi-Export either. This applies to both the export modules on the lighttable and in the darkroom. Am I the only one experiencing this problem? How can I get my presets back? Working with Linux Mint and updated from DT 5.6 and I use the AppImage. Thanks for further information. 5 posts - 4 participants Read full topic"
-    },
-    {
-     "title": "darktable 5.8.0 for older macOS versions (intel: 10.15 & silicon: 11.3 and later)",
-     "url": "https://discuss.pixls.us/t/darktable-5-8-0-for-older-macos-versions-intel-10-15-silicon-11-3-and-later/63759",
-     "author": "MStraeten",
-     "published": "2026-12-21T12:07:13+00:00",
-     "summary": "in addition to the the official package for macOS versions >=15. 0 here the inofficial builds with target release 10.15 / 11.3 and later + an additional x86_64 build for macos 14.4 for more modern AI: darktable-5.8.0_arm64.dmg (macOS >= 11.3) SHA2-256: 70facd943b0d5282652b611a090d5e7364e6b292dc7d1ed277b0250716b95100 darktable-5.8.0_x86_64-10.15.dmg (macOS >= 10.15) SHA2-256: 18407aeab89fe97093009a0afff866cbc5219823b877fc9bfaf5dd192303eb96 darktable-5.8.0_x86_64_14.4.dmg (macOS >= 14.4) SHA2-256: 794068414becd2ee2048b927f280de78a4c240cb49425183d8c6f6c0ad3b6fd1 For older macOS versions than 14.4"
-    },
-    {
-     "title": "darktable 5.8 released",
-     "url": "https://discuss.pixls.us/t/darktable-5-8-released/63755",
-     "author": "mino",
-     "published": "2026-12-21T11:20:08+00:00",
-     "summary": "darktable – 21 Dec 26 darktable 5.8.0 released We’re proud to announce the new feature release of darktable, 5.8.0! The github release is here: https://github.com/darktable-org/darktable/releases/tag/release-5.8.0. To build from source, do not use the autogenerated tarball provided by GitHub on... Thank you so much to everyone who contributed to this release. There are some seriously impressive and fun new features. ( @Pascal_Obry that is one cool photo on the news post you released - what is that colorful section in the middle? a folder with colorful paper?) 58 posts - 44 participants Read fu"
     }
    ]
   }
