@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:35:39.068924+00:00",
+ "generated_at": "2026-12-25T10:34:31.486734+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -25,14 +25,14 @@
      "url": "https://discuss.pixls.us/t/my-darktable-database-is-cooked-is-this-recoverable/63896",
      "author": "RitzReborn",
      "published": "2026-12-24T16:32:30+00:00",
-     "summary": "I updated from 5.0.1 (I think) to 5.6.2 I didn’t back up my database because I didn’t have to for previous updates and I didn’t feel like learning how. Now it’s corrupted. Thankfully I still have the finished versions of my favorites, but I can’t go back and change them. I think I messed up like 3 years of work. Please advise. 2 posts - 2 participants Read full topic"
+     "summary": "I updated from 5.0.1 (I think) to 5.6.2 I didn’t back up my database because I didn’t have to for previous updates and I didn’t feel like learning how. Now it’s corrupted. Thankfully I still have the finished versions of my favorites, but I can’t go back and change them. I think I messed up like 3 years of work. Please advise. 3 posts - 3 participants Read full topic"
     },
     {
      "title": "Two questions about keywords (sort by occurrences and issue>no-samples)",
      "url": "https://discuss.pixls.us/t/two-questions-about-keywords-sort-by-occurrences-and-issue-no-samples/63890",
      "author": "manu",
      "published": "2026-12-24T14:43:24+00:00",
-     "summary": "Hi! Is there a way I can sort my collection by keywords occurrences, that is sorted by the number of times each keyword has been assigned to a photo? Example: Outdoor (8523) Indoor (6471) blabla (5302) etc And what is this keyword darktable > issue > no-samples? 4 posts - 2 participants Read full topic"
+     "summary": "Hi! Is there a way I can sort my collection by keywords occurrences, that is sorted by the number of times each keyword has been assigned to a photo? Example: Outdoor (8523) Indoor (6471) blabla (5302) etc And what is this keyword darktable > issue > no-samples? 5 posts - 2 participants Read full topic"
     },
     {
      "title": "Malfunctioning history stack?",
@@ -124,13 +124,6 @@
      "author": "AdamD",
      "published": "2026-12-22T11:42:53+00:00",
      "summary": "I created a new topic hoping for some help . After moving from dt 5.6 to 5.8 I noticed the following problem. It takes more time to load an image into darkroom than in 5.6. The difference is not very significant with 20Mpx, but I have one photo 80Mpx and it takes around 1-2 minutes to open it in darkroom. It was definitely not the case in 5.6. Once loaded into darkroom, I can work with the 80Mpx file almost normally and seeing it in 100% poses no problem. However, the snapshot feature is unusable as the system becomes very slow and suggests quitting dt. With 20Mpx, it seems ok, but still sligh"
-    },
-    {
-     "title": "Snapshot dividing line color",
-     "url": "https://discuss.pixls.us/t/snapshot-dividing-line-color/63806",
-     "author": "Cranky",
-     "published": "2026-12-22T08:29:43+00:00",
-     "summary": "The dividing line used by the snapshot utility in split view appears to be white by default. However, my installed version of darktable utilises a red line, which I much prefer. Is this something that has been inherited from an older version of darktable, or is it a modification that I have applied at some point? I would like to know how to recreate it if necessary. 3 posts - 2 participants Read full topic"
     }
    ]
   }
