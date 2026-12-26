@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:00:22.377141+00:00",
+ "generated_at": "2026-12-26T16:26:15.498018+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -96,13 +96,6 @@
      "author": "stuntflyer",
      "published": "2026-12-23T17:09:23+00:00",
      "summary": "official/share_raw_xmp - create a zip file containing the selected RAW and it’s accompanying XMP file and place it in the downloads folder so that it may be attached to an issue. Can’t seem to find this in 5.8 release. Win 11 25H2 3 posts - 2 participants Read full topic"
-    },
-    {
-     "title": "darktable 5.8 - way to change the default mask operator?",
-     "url": "https://discuss.pixls.us/t/darktable-5-8-way-to-change-the-default-mask-operator/63864",
-     "author": "akgt94",
-     "published": "2026-12-23T15:03:08+00:00",
-     "summary": "I’ve done a couple of edits in 5.8. I find that the default mask operator is union, but that’s not what I want. Pre-5.8 when you use drawn and parametric masks, the operator was intersection(?). On the 5.8 edits I’ve done, that’s the operator that I had to switch to. I was poking around and haven’t found a way to change the default mask operator. The way I’ve been using darktable, I haven’t found a use case where I’d want the union operator to be the default. I’ve had some challenging photos where complex mask booleans would have been helpful, but that’s an edge case for me. 20 posts - 10 part"
     }
    ]
   }
