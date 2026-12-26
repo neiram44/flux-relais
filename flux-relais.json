@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:26:15.498018+00:00",
+ "generated_at": "2026-12-26T20:55:01.467927+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -75,27 +75,6 @@
      "author": "nick_nezis",
      "published": "2026-12-24T02:39:36+00:00",
      "summary": "Hi all, I’m looking for a few Windows users who can spare 10 minutes to test an experimental darktable build. It is about CPU speed, so you don’t need a graphics card for it. What it is about. The Windows package of darktable is built so that it runs on every 64 bit PC, even a very old one. The price is that it doesn’t use the faster instructions (AVX2) that nearly every PC of the last ten years has. This test build contains the processing modules twice, and darktable picks the right set for your CPU when it starts. In my first tests a typical edit got 11% faster on an Intel Mac and about 20% "
-    },
-    {
-     "title": "droidtable: darktable for android",
-     "url": "https://discuss.pixls.us/t/droidtable-darktable-for-android/63873",
-     "author": "droidtable",
-     "published": "2026-12-23T19:25:37+00:00",
-     "summary": "Hello Community, this is my first time in this forum at all but I think that this is also the right place to present my project. In the past I always thought of a way on how I would be able to edit my raw files on an android device. But I had never seen a working solution. A few weeks ago I started playing around and with the help of AI I wanted to know what is needed to get darktable running on android. The biggest issue is gtk. So I checked if it would be possible to get a darktable build without gtk. Luckily my tests were promising and so I continued. I added a really simple UI and started "
-    },
-    {
-     "title": "Meet the new white balancing workflow",
-     "url": "https://discuss.pixls.us/t/meet-the-new-white-balancing-workflow/63870",
-     "author": "system",
-     "published": "2026-12-23T17:49:29+00:00",
-     "summary": "Two modules in darktable’s early pipeline have an opinion about the light’s color in your scene: white balance and color calibration . Their interaction can be hard to follow, because what happens between them (and inside the modules in between) is fairly involved. This post tells the story of how we got here, why the new mode is worth switching to, and gives practical, opinionated advice on how to white balance in darktable. If you just want the quick tips, scroll down . If you want to understand the setup: buckle up. This is a companion discussion topic for the original entry at https://www."
-    },
-    {
-     "title": "Lua script missing?",
-     "url": "https://discuss.pixls.us/t/lua-script-missing/63868",
-     "author": "stuntflyer",
-     "published": "2026-12-23T17:09:23+00:00",
-     "summary": "official/share_raw_xmp - create a zip file containing the selected RAW and it’s accompanying XMP file and place it in the downloads folder so that it may be attached to an issue. Can’t seem to find this in 5.8 release. Win 11 25H2 3 posts - 2 participants Read full topic"
     }
    ]
   }
