@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:56:21.534685+00:00",
+ "generated_at": "2026-12-26T03:01:31.927217+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Possible relight addition to a future darktable release?",
+     "url": "https://discuss.pixls.us/t/possible-relight-addition-to-a-future-darktable-release/63937",
+     "author": "perriko",
+     "published": "2026-12-26T00:56:08+00:00",
+     "summary": "I am no competent coder, but for some time I had been using my own hacked software (with the help of Claude) using the SAM1 and SAM2 segmentation models to create masks that I imported into darktable as external rastermasks. This process had is inherent tedium and shortcomings. I started following discussions on this platform and was engaged by the discussions with @Masterpiga on the development of the new masking environment. After using the nightlies and now 5.8, I wonder how i managed without it in the past! Thankyou to all who made this possible! I have not run my homebrew masking app sinc"
+    },
     {
      "title": "darktable 5.8 crashes & hard reboots computer",
      "url": "https://discuss.pixls.us/t/darktable-5-8-crashes-hard-reboots-computer/63901",
