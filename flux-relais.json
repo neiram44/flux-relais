@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:01:31.927217+00:00",
+ "generated_at": "2026-12-26T10:00:22.377141+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,20 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Darktable workspaces, library, and xmp, how do they work together? Any best practices to use workspaces?",
+     "url": "https://discuss.pixls.us/t/darktable-workspaces-library-and-xmp-how-do-they-work-together-any-best-practices-to-use-workspaces/63953",
+     "author": "chris",
+     "published": "2026-12-26T09:47:30+00:00",
+     "summary": "Before installing the new darktable and starting to use different workspaces (I know they are not new, only the GUI, but new for me), I tried to clarify a detail which I was not able to find final answers in the manual or here on pixls.us. I am using git to store my xmps (and git-annex for the raw files), which might be relevant. When I have two workspaces with images present in both of them, as far as I understand it, as database has precedence over xmp, the xmp will always be rewritten whenever I switch the workspace and touch an image (e.g. by adding a tag or do some editing). Is this corre"
+    },
+    {
+     "title": "Is the demosaic module holding DT back?",
+     "url": "https://discuss.pixls.us/t/is-the-demosaic-module-holding-dt-back/63949",
+     "author": "T_N_Args",
+     "published": "2026-12-26T09:09:20+00:00",
+     "summary": "I saw a recent video on DT by Andy Astbury in which he said that the DT demosaic algorithms “should be collecting their old age pension now”, when it comes to getting great results from denoising. https://youtu.be/lY39EigzsqA?si=6pFMNYxt6o4yXOod&t=213 He was explaining that there is “no way” to get benchmark-level combinations of denoising and detail retention with DT, either using the denoise module or the ML options. And he blamed it very much on the demosaicing algorithms. What can be done about that by the DT team? Nothing? Is it some kind of hard limitation? I did a little test involving "
+    },
     {
      "title": "Possible relight addition to a future darktable release?",
      "url": "https://discuss.pixls.us/t/possible-relight-addition-to-a-future-darktable-release/63937",
@@ -89,13 +103,6 @@
      "author": "akgt94",
      "published": "2026-12-23T15:03:08+00:00",
      "summary": "I’ve done a couple of edits in 5.8. I find that the default mask operator is union, but that’s not what I want. Pre-5.8 when you use drawn and parametric masks, the operator was intersection(?). On the 5.8 edits I’ve done, that’s the operator that I had to switch to. I was poking around and haven’t found a way to change the default mask operator. The way I’ve been using darktable, I haven’t found a use case where I’d want the union operator to be the default. I’ve had some challenging photos where complex mask booleans would have been helpful, but that’s an edge case for me. 20 posts - 10 part"
-    },
-    {
-     "title": "Youtubers, please study the material before you present it",
-     "url": "https://discuss.pixls.us/t/youtubers-please-study-the-material-before-you-present-it/63852",
-     "author": "Masterpiga",
-     "published": "2026-12-23T09:20:25+00:00",
-     "summary": "Dear youtubers making videos about darktable, As a member of this community and a contributor to the project, I am very grateful for the dissemination work that you do. At the same time, I cannot avoid being disappointed by the fact that most of (if not all) the videos that are being posted do not appear to be very well documented, and contribute to disseminate wrong, incomplete and possibly misleading information. Most of the new features in 5.8 are already documented in the official manual, with further details to be found in the PR discussions and in many threads in this forum. And if you h"
     }
    ]
   }
