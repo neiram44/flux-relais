@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:16:03.753158+00:00",
+ "generated_at": "2026-12-27T14:39:31.620335+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Darktable DNG 1.7.1 import/export without Adobe SDK",
+     "url": "https://discuss.pixls.us/t/darktable-dng-1-7-1-import-export-without-adobe-sdk/63989",
+     "author": "BR1py",
+     "published": "2026-12-27T12:36:04+00:00",
+     "summary": "Thanks for the feedback on the previous darktable-dngio releases. I’ve released darktable-dngio 5.8.0-dngio.6, which builds without the Adobe DNG SDK: https://github.com/BR1py/darktable-dngio The build uses libdngio 1.0.0, an independent library for DNG import and export that integrates with LibRaw. https://github.com/BR1py/libdngio The release includes a Linux x86_64 AppImage tested on Ubuntu and a Windows x64 installer. macOS support is still pending. https://github.com/BR1py/darktable-dngio/releases/tag/5.8.0-dngio.6 I hope this work can eventually become part of an official darktable relea"
+    },
     {
      "title": "HDR purity slider in AgX",
      "url": "https://discuss.pixls.us/t/hdr-purity-slider-in-agx/63975",
@@ -61,20 +68,6 @@
      "author": "manu",
      "published": "2026-12-24T14:43:24+00:00",
      "summary": "Hi! Is there a way I can sort my collection by keywords occurrences, that is sorted by the number of times each keyword has been assigned to a photo? Example: Outdoor (8523) Indoor (6471) blabla (5302) etc And what is this keyword darktable > issue > no-samples? 6 posts - 2 participants Read full topic"
-    },
-    {
-     "title": "Malfunctioning history stack?",
-     "url": "https://discuss.pixls.us/t/malfunctioning-history-stack/63887",
-     "author": "drktbl_user",
-     "published": "2026-12-24T13:32:21+00:00",
-     "summary": "– Latest stable darktable version (5.8.0), never seen this in previous stable versions – Before I file a bug report on GitHub, I want to check if I’m the only one running into the following two issues: 1 Selecting original frequently partially resets the history stack all by itself. I’m not able to see any pattern in both when it happens (very often, but not always) and to what point in the stack it is reset. 2 No longer able to correctly reset the history stack by selecting original (if that works, see 1 ) and pressing compress history stack . The history stack is reset but some modules are n"
-    },
-    {
-     "title": "No OpenCl Support",
-     "url": "https://discuss.pixls.us/t/no-opencl-support/63886",
-     "author": "mangray",
-     "published": "2026-12-24T12:49:44+00:00",
-     "summary": "In version 5.8.0, it states that OpenCL is not supported—even though the OpenCL driver options for both Intel and Nvidia are checked. In version 5.6.2, it works perfectly. I am using the AppImage on Linux Mint 21.3. 2 posts - 2 participants Read full topic"
     }
    ]
   }
