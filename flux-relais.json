@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:39:31.620335+00:00",
+ "generated_at": "2026-12-27T19:48:21.577444+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -54,20 +54,6 @@
      "author": "bbill",
      "published": "2026-12-24T22:54:06+00:00",
      "summary": "Hi… Running Debian testing with Linux 7.4 kernel. Compiled v5.8 myself. Seemed to work fine. Tried to edit a recent photo taken with my Canon R5m2, RAW file. Imported the image to my Library. I needed to a little rotate to one image. Open Rotate module. Start to rotate. Darktable immediately crash and laptop hard reboot. Tried 3 more times same thing. Thought maybe it was a 7.4 kernel bug. Rebooted with 7.3.10 kernel. This time it got a further. I was able to do a little rotating. Adjust the exposure a little. Went back to the Rotate a couple times. Then crash and hard reboot again. Has anyone"
-    },
-    {
-     "title": "My Darktable database is cooked, is this recoverable?",
-     "url": "https://discuss.pixls.us/t/my-darktable-database-is-cooked-is-this-recoverable/63896",
-     "author": "RitzReborn",
-     "published": "2026-12-24T16:32:30+00:00",
-     "summary": "I updated from 5.0.1 (I think) to 5.6.2 I didn’t back up my database because I didn’t have to for previous updates and I didn’t feel like learning how. Now it’s corrupted. Thankfully I still have the finished versions of my favorites, but I can’t go back and change them. I think I messed up like 3 years of work. Please advise. 3 posts - 3 participants Read full topic"
-    },
-    {
-     "title": "Two questions about keywords (sort by occurrences and issue>no-samples)",
-     "url": "https://discuss.pixls.us/t/two-questions-about-keywords-sort-by-occurrences-and-issue-no-samples/63890",
-     "author": "manu",
-     "published": "2026-12-24T14:43:24+00:00",
-     "summary": "Hi! Is there a way I can sort my collection by keywords occurrences, that is sorted by the number of times each keyword has been assigned to a photo? Example: Outdoor (8523) Indoor (6471) blabla (5302) etc And what is this keyword darktable > issue > no-samples? 6 posts - 2 participants Read full topic"
     }
    ]
   }
