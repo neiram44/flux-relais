@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:48:21.577444+00:00",
+ "generated_at": "2026-12-27T23:55:28.502732+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -47,13 +47,6 @@
      "author": "perriko",
      "published": "2026-12-26T00:56:08+00:00",
      "summary": "I am no competent coder, but for some time I had been using my own hacked software (with the help of Claude) using the SAM1 and SAM2 segmentation models to create masks that I imported into darktable as external rastermasks. This process had is inherent tedium and shortcomings. I started following discussions on this platform and was engaged by the discussions with @Masterpiga on the development of the new masking environment. After using the nightlies and now 5.8, I wonder how i managed without it in the past! Thankyou to all who made this possible! I have not run my homebrew masking app sinc"
-    },
-    {
-     "title": "darktable 5.8 crashes & hard reboots computer",
-     "url": "https://discuss.pixls.us/t/darktable-5-8-crashes-hard-reboots-computer/63901",
-     "author": "bbill",
-     "published": "2026-12-24T22:54:06+00:00",
-     "summary": "Hi… Running Debian testing with Linux 7.4 kernel. Compiled v5.8 myself. Seemed to work fine. Tried to edit a recent photo taken with my Canon R5m2, RAW file. Imported the image to my Library. I needed to a little rotate to one image. Open Rotate module. Start to rotate. Darktable immediately crash and laptop hard reboot. Tried 3 more times same thing. Thought maybe it was a 7.4 kernel bug. Rebooted with 7.3.10 kernel. This time it got a further. I was able to do a little rotating. Adjust the exposure a little. Went back to the Rotate a couple times. Then crash and hard reboot again. Has anyone"
     }
    ]
   }
