@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:55:01.467927+00:00",
+ "generated_at": "2026-12-27T00:50:11.500655+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "HDR purity slider in AgX",
+     "url": "https://discuss.pixls.us/t/hdr-purity-slider-in-agx/63975",
+     "author": "don51",
+     "published": "2026-12-26T23:48:00+00:00",
+     "summary": "I need to understand the following statement in DT user manual regarding AgX HDR purity slider. [Quote] HDR purity: For HDR output, how much of the extra saturation and hue shift that comes from extending the highlights to the peak is kept (default 50%). This control has no effect on SDR output, and is hidden for edits that do not follow the output peak. [UNQUOTE] I would appreciate it if anyone helps me understand correctly what the author tries to tell the DT users. 1 post - 1 participant Read full topic"
+    },
     {
      "title": "Darktable workspaces, library, and xmp, how do they work together? Any best practices to use workspaces?",
      "url": "https://discuss.pixls.us/t/darktable-workspaces-library-and-xmp-how-do-they-work-together-any-best-practices-to-use-workspaces/63953",
