@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:50:25.537968+00:00",
+ "generated_at": "2026-12-29T01:55:03.912270+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Switching to darkroom is slow with dt 5.8",
+     "url": "https://discuss.pixls.us/t/switching-to-darkroom-is-slow-with-dt-5-8/64031",
+     "author": "Sulphur",
+     "published": "2026-12-28T18:08:41+00:00",
+     "summary": "With dt 5.6.2 it takes about one second from double-clicking or pressing ‘D’ on an image in lighttable to showing up in darkroom. With 5.8 it takes about 2+ seconds to open in darkroom. Afterwards, being already in darkroom, switching images with space/backspace or clicking in the filmstrip is instantaneous again. Only entering darkroom takes time with dt 5.8, independent which image I open. How did I compare: firing up the offical appimages 5.6.2 and 5.8 of dt with unaltered default settings with pre-deleted ~/.config/darktable and ~/.cache/darktable directories with pre-deleted *.xmp sidecar"
+    },
     {
      "title": "Darktable, 5.8, maintenance, life",
      "url": "https://discuss.pixls.us/t/darktable-5-8-maintenance-life/64026",
@@ -32,7 +39,7 @@
      "url": "https://discuss.pixls.us/t/hdr-purity-slider-in-agx/63975",
      "author": "don51",
      "published": "2026-12-26T23:48:00+00:00",
-     "summary": "I need to understand the following statement in DT user manual regarding AgX HDR purity slider. [Quote] HDR purity: For HDR output, how much of the extra saturation and hue shift that comes from extending the highlights to the peak is kept (default 50%). This control has no effect on SDR output, and is hidden for edits that do not follow the output peak. [UNQUOTE] I would appreciate it if anyone helps me understand correctly what the author tries to tell the DT users. 8 posts - 4 participants Read full topic"
+     "summary": "I need to understand the following statement in DT user manual regarding AgX HDR purity slider. [Quote] HDR purity: For HDR output, how much of the extra saturation and hue shift that comes from extending the highlights to the peak is kept (default 50%). This control has no effect on SDR output, and is hidden for edits that do not follow the output peak. [UNQUOTE] I would appreciate it if anyone helps me understand correctly what the author tries to tell the DT users. 12 posts - 5 participants Read full topic"
     },
     {
      "title": "Darktable workspaces, library, and xmp, how do they work together? Any best practices to use workspaces?",
@@ -47,13 +54,6 @@
      "author": "T_N_Args",
      "published": "2026-12-26T09:09:20+00:00",
      "summary": "I saw a recent video on DT by Andy Astbury in which he said that the DT demosaic algorithms “should be collecting their old age pension now”, when it comes to getting great results from denoising. https://youtu.be/lY39EigzsqA?si=6pFMNYxt6o4yXOod&t=213 He was explaining that there is “no way” to get benchmark-level combinations of denoising and detail retention with DT, either using the denoise module or the ML options. And he blamed it very much on the demosaicing algorithms. What can be done about that by the DT team? Nothing? Is it some kind of hard limitation? I did a little test involving "
-    },
-    {
-     "title": "Possible relight addition to a future darktable release?",
-     "url": "https://discuss.pixls.us/t/possible-relight-addition-to-a-future-darktable-release/63937",
-     "author": "perriko",
-     "published": "2026-12-26T00:56:08+00:00",
-     "summary": "I am no competent coder, but for some time I had been using my own hacked software (with the help of Claude) using the SAM1 and SAM2 segmentation models to create masks that I imported into darktable as external rastermasks. This process had is inherent tedium and shortcomings. I started following discussions on this platform and was engaged by the discussions with @Masterpiga on the development of the new masking environment. After using the nightlies and now 5.8, I wonder how i managed without it in the past! Thankyou to all who made this possible! I have not run my homebrew masking app sinc"
     }
    ]
   }
