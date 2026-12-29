@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:37:16.205689+00:00",
+ "generated_at": "2026-12-29T18:02:06.201136+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Find similar photos in darktable on the Mac, at native speed with Apple Vision AI",
+     "url": "https://discuss.pixls.us/t/find-similar-photos-in-darktable-on-the-mac-at-native-speed-with-apple-vision-ai/64067",
+     "author": "mypelz",
+     "published": "2026-12-29T16:02:10+00:00",
+     "summary": "Hi all, I was missing a way to find similar photos in darktable, so I made a small Lua plugin for the Mac. It adds a panel to the lighttable with two functions: find similar groups the photos shown that look alike and were taken close together, and steps you through the groups. I use it for culling. more like this shows the photos in your library that look most like the selected one. It uses the image model built into macOS (Apple Vision AI), so everything runs locally: no upload, no Python, no model download. The plugin only filters the collection. It never changes photos, ratings or tags. Sp"
+    },
     {
      "title": "aaSuperRes: Zero-shot, single-image 2× super-resolution plugin for darktable (16-bit TIFF, no external training data)",
      "url": "https://discuss.pixls.us/t/aasuperres-zero-shot-single-image-2x-super-resolution-plugin-for-darktable-16-bit-tiff-no-external-training-data/64051",
@@ -47,13 +54,6 @@
      "author": "don51",
      "published": "2026-12-26T23:48:00+00:00",
      "summary": "I need to understand the following statement in DT user manual regarding AgX HDR purity slider. [Quote] HDR purity: For HDR output, how much of the extra saturation and hue shift that comes from extending the highlights to the peak is kept (default 50%). This control has no effect on SDR output, and is hidden for edits that do not follow the output peak. [UNQUOTE] I would appreciate it if anyone helps me understand correctly what the author tries to tell the DT users. 12 posts - 5 participants Read full topic"
-    },
-    {
-     "title": "Darktable workspaces, library, and xmp, how do they work together? Any best practices to use workspaces?",
-     "url": "https://discuss.pixls.us/t/darktable-workspaces-library-and-xmp-how-do-they-work-together-any-best-practices-to-use-workspaces/63953",
-     "author": "chris",
-     "published": "2026-12-26T09:47:30+00:00",
-     "summary": "Before installing the new darktable and starting to use different workspaces (I know they are not new, only the GUI, but new for me), I tried to clarify a detail which I was not able to find final answers in the manual or here on pixls.us. I am using git to store my xmps (and git-annex for the raw files), which might be relevant. When I have two workspaces with images present in both of them, as far as I understand it, as database has precedence over xmp, the xmp will always be rewritten whenever I switch the workspace and touch an image (e.g. by adding a tag or do some editing). Is this corre"
     }
    ]
   }
