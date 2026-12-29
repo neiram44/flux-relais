@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:55:03.912270+00:00",
+ "generated_at": "2026-12-29T09:37:16.205689+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "aaSuperRes: Zero-shot, single-image 2× super-resolution plugin for darktable (16-bit TIFF, no external training data)",
+     "url": "https://discuss.pixls.us/t/aasuperres-zero-shot-single-image-2x-super-resolution-plugin-for-darktable-16-bit-tiff-no-external-training-data/64051",
+     "author": "aaron-michael-cohen",
+     "published": "2026-12-29T07:48:56+00:00",
+     "summary": "Hi everyone, I wanted to share a small open-source project I built for my own darktable workflow: aaSuperRes (GPL-3.0 + commercial dual license), a single-image zero-shot 2× upscaler with a native darktable Lua export plugin. Repository: GitHub - aaron-michael-cohen/aasuperRes: Zero-shot, single-image 2x super-resolution for photography and darktable (16-bit TIFF, zero external training data) · GitHub Why I built it When cropping deep into wildlife frames or preparing 16-bit files for large prints, pre-trained upscalers (Topaz, Real-ESRGAN, or darktable’s RealPLKSR) rely on external training d"
+    },
     {
      "title": "Switching to darkroom is slow with dt 5.8",
      "url": "https://discuss.pixls.us/t/switching-to-darkroom-is-slow-with-dt-5-8/64031",
@@ -47,13 +54,6 @@
      "author": "chris",
      "published": "2026-12-26T09:47:30+00:00",
      "summary": "Before installing the new darktable and starting to use different workspaces (I know they are not new, only the GUI, but new for me), I tried to clarify a detail which I was not able to find final answers in the manual or here on pixls.us. I am using git to store my xmps (and git-annex for the raw files), which might be relevant. When I have two workspaces with images present in both of them, as far as I understand it, as database has precedence over xmp, the xmp will always be rewritten whenever I switch the workspace and touch an image (e.g. by adding a tag or do some editing). Is this corre"
-    },
-    {
-     "title": "Is the demosaic module holding DT back?",
-     "url": "https://discuss.pixls.us/t/is-the-demosaic-module-holding-dt-back/63949",
-     "author": "T_N_Args",
-     "published": "2026-12-26T09:09:20+00:00",
-     "summary": "I saw a recent video on DT by Andy Astbury in which he said that the DT demosaic algorithms “should be collecting their old age pension now”, when it comes to getting great results from denoising. https://youtu.be/lY39EigzsqA?si=6pFMNYxt6o4yXOod&t=213 He was explaining that there is “no way” to get benchmark-level combinations of denoising and detail retention with DT, either using the denoise module or the ML options. And he blamed it very much on the demosaicing algorithms. What can be done about that by the DT team? Nothing? Is it some kind of hard limitation? I did a little test involving "
     }
    ]
   }
