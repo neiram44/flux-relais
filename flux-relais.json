@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:29:32.059537+00:00",
+ "generated_at": "2026-12-30T15:11:41.805241+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -40,13 +40,6 @@
      "author": "Pascal_Obry",
      "published": "2026-12-28T16:09:09+00:00",
      "summary": "Hi community, After this 5.8 release, a big one with many changes but also a huge set of fixes done with the help of the AI, I wanted to thanks the community for all the feedback and help making Darktable 5.8 what it is. We are a small but healthy team working on the code and maintenance part but also on the documentation part. The documentation is moving fast and following closely the new release. And not only that but there is quite some people working on the translation of the manual. Thanks to you all for the work! On my side I’m trying to follow the fast pace imposed by the AI developed P"
-    },
-    {
-     "title": "Darktable DNG 1.7.1 import/export without Adobe SDK",
-     "url": "https://discuss.pixls.us/t/darktable-dng-1-7-1-import-export-without-adobe-sdk/63989",
-     "author": "BR1py",
-     "published": "2026-12-27T12:36:04+00:00",
-     "summary": "Thanks for the feedback on the previous darktable-dngio releases. I’ve released darktable-dngio 5.8.0-dngio.6, which builds without the Adobe DNG SDK: https://github.com/BR1py/darktable-dngio The build uses libdngio 1.0.0, an independent library for DNG import and export that integrates with LibRaw. https://github.com/BR1py/libdngio The release includes a Linux x86_64 AppImage tested on Ubuntu and a Windows x64 installer. macOS support is still pending. https://github.com/BR1py/darktable-dngio/releases/tag/5.8.0-dngio.6 I hope this work can eventually become part of an official darktable relea"
     }
    ]
   }
