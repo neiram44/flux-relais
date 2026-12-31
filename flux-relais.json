@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:43:10.983608+00:00",
+ "generated_at": "2026-12-31T10:56:53.118035+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Port perceptual contrast option in filmic",
+     "url": "https://discuss.pixls.us/t/port-perceptual-contrast-option-in-filmic/64116",
+     "author": "Soupy",
+     "published": "2026-12-31T02:59:17+00:00",
+     "summary": "A while back I opened a github issue to see if any devs were interested in porting the new ‘perceptual’ contrast option in filmic rgb from ansel to darktable. Like the ‘safe’ option, it doesn’t give the orange warnings that ‘hard’ and ‘soft’ do, allowing to raise contrast much more, while at the same time retaining better contrast in highlights and shadows than the ‘safe’ option. The best of both worlds. I believe it has become ansel’s default. Filmic isn’t as popular now as it used to be and @Jens-Hanno_Schwalm suggested I might have to do it myself. I am not a dev, but asked chatgpt to do th"
+    },
     {
      "title": "Find similar photos in darktable on the Mac, at native speed with Apple Vision AI",
      "url": "https://discuss.pixls.us/t/find-similar-photos-in-darktable-on-the-mac-at-native-speed-with-apple-vision-ai/64067",
