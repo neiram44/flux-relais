@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:56:53.118035+00:00",
+ "generated_at": "2026-12-31T18:46:11.380121+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,13 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Optimal colour accuracy with new white balance workflow and colour checker",
+     "url": "https://discuss.pixls.us/t/optimal-colour-accuracy-with-new-white-balance-workflow-and-colour-checker/64134",
+     "author": "qwer",
+     "published": "2026-12-31T17:35:18+00:00",
+     "summary": "Question 01: What is the optimal strategy for maximum colour accuracy with a colour checker, with the new white balance workflow? Question 02: Previously, all my cameras were set to Daylight in camera, but now, the camera setting has a significant effect on how the image is being processed in dt, should I set it to AWB instead? Question 03: How would a horribly borked in-camera WB affect demosaicing specifically? Because I suspect there is a significant difference between demosaicing with correct WB and demosaicing with terrible WB and then later fixed by colour calibration. I have read about "
+    },
     {
      "title": "Port perceptual contrast option in filmic",
      "url": "https://discuss.pixls.us/t/port-perceptual-contrast-option-in-filmic/64116",
@@ -33,20 +40,6 @@
      "author": "aaron-michael-cohen",
      "published": "2026-12-29T07:48:56+00:00",
      "summary": "Hi everyone, I wanted to share a small open-source project I built for my own darktable workflow: aaSuperRes (GPL-3.0 + commercial dual license), a single-image zero-shot 2× upscaler with a native darktable Lua export plugin. Repository: GitHub - aaron-michael-cohen/aasuperRes: Zero-shot, single-image 2x super-resolution for photography and darktable (16-bit TIFF, zero external training data) · GitHub Why I built it When cropping deep into wildlife frames or preparing 16-bit files for large prints, pre-trained upscalers (Topaz, Real-ESRGAN, or darktable’s RealPLKSR) rely on external training d"
-    },
-    {
-     "title": "Switching to darkroom is slow with dt 5.8",
-     "url": "https://discuss.pixls.us/t/switching-to-darkroom-is-slow-with-dt-5-8/64031",
-     "author": "Sulphur",
-     "published": "2026-12-28T18:08:41+00:00",
-     "summary": "With dt 5.6.2 it takes about one second from double-clicking or pressing ‘D’ on an image in lighttable to showing up in darkroom. With 5.8 it takes about 2+ seconds to open in darkroom. Afterwards, being already in darkroom, switching images with space/backspace or clicking in the filmstrip is instantaneous again. Only entering darkroom takes time with dt 5.8, independent which image I open. How did I compare: firing up the offical appimages 5.6.2 and 5.8 of dt with unaltered default settings with pre-deleted ~/.config/darktable and ~/.cache/darktable directories with pre-deleted *.xmp sidecar"
-    },
-    {
-     "title": "Darktable, 5.8, maintenance, life",
-     "url": "https://discuss.pixls.us/t/darktable-5-8-maintenance-life/64026",
-     "author": "Pascal_Obry",
-     "published": "2026-12-28T16:09:09+00:00",
-     "summary": "Hi community, After this 5.8 release, a big one with many changes but also a huge set of fixes done with the help of the AI, I wanted to thanks the community for all the feedback and help making Darktable 5.8 what it is. We are a small but healthy team working on the code and maintenance part but also on the documentation part. The documentation is moving fast and following closely the new release. And not only that but there is quite some people working on the translation of the manual. Thanks to you all for the work! On my side I’m trying to follow the fast pace imposed by the AI developed P"
     }
    ]
   }
