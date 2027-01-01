@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:25:56.206264+00:00",
+ "generated_at": "2027-01-01T23:38:56.756269+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -13,6 +13,20 @@
   "pixls — darktable category": {
    "url": "https://discuss.pixls.us/c/software/darktable/19.rss",
    "items": [
+    {
+     "title": "Time-lapse again",
+     "url": "https://discuss.pixls.us/t/time-lapse-again/64186",
+     "author": "9uenther",
+     "published": "2027-01-01T22:41:41+00:00",
+     "summary": "Hi @all , I’ve implemented my previous time-lapse solution into the current version with the help of AI. My prototype seems to work reasonably well. Would anyone be interested in testing it—perhaps using your own time-lapse footage and the workflow I’ve devised? 2 posts - 2 participants Read full topic"
+    },
+    {
+     "title": "Confused about printing, color profiles and clipping. Pls help!",
+     "url": "https://discuss.pixls.us/t/confused-about-printing-color-profiles-and-clipping-pls-help/64178",
+     "author": "vamarci",
+     "published": "2027-01-01T18:57:51+00:00",
+     "summary": "Hello all, So I’m preparing some photos for printing. I know which paper (Canson Lustre) and which printer (a large fine-art Epson printer) will be used. Here’s the thing: I’m still learning about color profiles and how that impacts histogram, clipping, etc. So I’m very confused about clipping, color profiles, and the like. Here are some questions: Clipping indicator shows which part of the image (at the end of the pipeline?) is crushed into pure black/white, given the lower thershold and upper thershold set in the clipping menu. Is my understanding so far correct? Should i set the clipping lo"
+    },
     {
      "title": "Optimal colour accuracy with new white balance workflow and colour checker",
      "url": "https://discuss.pixls.us/t/optimal-colour-accuracy-with-new-white-balance-workflow-and-colour-checker/64134",
