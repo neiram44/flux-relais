@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:21:08.756793+00:00",
+ "generated_at": "2027-01-01T17:25:56.206264+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -26,13 +26,6 @@
      "author": "Soupy",
      "published": "2026-12-31T02:59:17+00:00",
      "summary": "A while back I opened a github issue to see if any devs were interested in porting the new ‘perceptual’ contrast option in filmic rgb from ansel to darktable. Like the ‘safe’ option, it doesn’t give the orange warnings that ‘hard’ and ‘soft’ do, allowing to raise contrast much more, while at the same time retaining better contrast in highlights and shadows than the ‘safe’ option. The best of both worlds. I believe it has become ansel’s default. Filmic isn’t as popular now as it used to be and @Jens-Hanno_Schwalm suggested I might have to do it myself. I am not a dev, but asked chatgpt to do th"
-    },
-    {
-     "title": "Find similar photos in darktable on the Mac, at native speed with Apple Vision AI",
-     "url": "https://discuss.pixls.us/t/find-similar-photos-in-darktable-on-the-mac-at-native-speed-with-apple-vision-ai/64067",
-     "author": "mypelz",
-     "published": "2026-12-29T16:02:10+00:00",
-     "summary": "Hi all, I was missing a way to find similar photos in darktable, so I made a small Lua plugin for the Mac. It adds a panel to the lighttable with two functions: find similar groups the photos shown that look alike and were taken close together, and steps you through the groups. I use it for culling. more like this shows the photos in your library that look most like the selected one. It uses the image model built into macOS (Apple Vision AI), so everything runs locally: no upload, no Python, no model download. The plugin only filters the collection. It never changes photos, ratings or tags. Sp"
     }
    ]
   }
