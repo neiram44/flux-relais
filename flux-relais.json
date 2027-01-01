@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:37:06.926086+00:00",
+ "generated_at": "2027-01-01T08:21:08.756793+00:00",
  "window_hours": 72,
  "feeds": {
   "pixls — search mariengb": {
@@ -33,13 +33,6 @@
      "author": "mypelz",
      "published": "2026-12-29T16:02:10+00:00",
      "summary": "Hi all, I was missing a way to find similar photos in darktable, so I made a small Lua plugin for the Mac. It adds a panel to the lighttable with two functions: find similar groups the photos shown that look alike and were taken close together, and steps you through the groups. I use it for culling. more like this shows the photos in your library that look most like the selected one. It uses the image model built into macOS (Apple Vision AI), so everything runs locally: no upload, no Python, no model download. The plugin only filters the collection. It never changes photos, ratings or tags. Sp"
-    },
-    {
-     "title": "aaSuperRes: Zero-shot, single-image 2× super-resolution plugin for darktable (16-bit TIFF, no external training data)",
-     "url": "https://discuss.pixls.us/t/aasuperres-zero-shot-single-image-2x-super-resolution-plugin-for-darktable-16-bit-tiff-no-external-training-data/64051",
-     "author": "aaron-michael-cohen",
-     "published": "2026-12-29T07:48:56+00:00",
-     "summary": "Hi everyone, I wanted to share a small open-source project I built for my own darktable workflow: aaSuperRes (GPL-3.0 + commercial dual license), a single-image zero-shot 2× upscaler with a native darktable Lua export plugin. Repository: GitHub - aaron-michael-cohen/aasuperRes: Zero-shot, single-image 2x super-resolution for photography and darktable (16-bit TIFF, zero external training data) · GitHub Why I built it When cropping deep into wildlife frames or preparing 16-bit files for large prints, pre-trained upscalers (Topaz, Real-ESRGAN, or darktable’s RealPLKSR) rely on external training d"
     }
    ]
   }
